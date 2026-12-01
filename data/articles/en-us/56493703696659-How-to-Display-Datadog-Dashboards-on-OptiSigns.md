@@ -3,7 +3,7 @@
 **Article ID:** 56493703696659
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns
-**Last Updated:** 2026-11-25T17:02:49+00:00
+**Last Updated:** 2026-12-01T04:08:56+00:00
 ---
 
 With the Datadog app, you can display a live Datadog dashboard on any OptiSigns screen.

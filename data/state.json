@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-11-30T12:07:12.740687+00:00",
+  "last_sync": "2026-12-01T19:47:23.603003+00:00",
   "articles": {
     "53216900345875": {
       "id": 53216900345875,
@@ -3028,19 +3028,19 @@
     "360050665413": {
       "id": 360050665413,
       "slug": "360050665413-How-to-Use-the-Dropbox-App",
-      "hash_val": "898d748bdbec4b219f00e277fbc9a3381760720200be22a10bbe51d79181f8cb",
-      "updated_at": "2026-11-25T18:07:42+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360050665413howtousethedrop-kt8f9zl1j83s",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360050665413howtousethedrop-kt8f9zl1j83s",
+      "hash_val": "5c0f02fb6215ed6f1db124b775dd9ff49dfa8f877a8fad6a86cd0e5b72800148",
+      "updated_at": "2026-11-30T20:39:35+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360050665413howtousethedrop-0nfrxlfwcsnq",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360050665413howtousethedrop-0nfrxlfwcsnq",
       "locale": "en-us"
     },
     "360050665253": {
       "id": 360050665253,
       "slug": "360050665253-How-to-Use-the-OneDrive-App",
-      "hash_val": "e159fef97db607b9c3f39d177807dd456ae95c707ef98869b368fa6a0adbbdb5",
-      "updated_at": "2026-11-25T18:07:47+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360050665253howtousetheoned-5d8e3nf63a36",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360050665253howtousetheoned-5d8e3nf63a36",
+      "hash_val": "6e48987228f12ed63b7bd366e48dffc8c26f44b8778a81e1ef4f77c9f22129ff",
+      "updated_at": "2026-11-30T20:52:59+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360050665253howtousetheoned-cdjgy8qoyim5",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360050665253howtousetheoned-cdjgy8qoyim5",
       "locale": "en-us"
     },
     "360050664913": {
@@ -3523,10 +3523,10 @@
     "56493703696659": {
       "id": 56493703696659,
       "slug": "56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns",
-      "hash_val": "6fc3df8dee376f3edc0120583a5a9589029c279496dde01e09f7bfb809e971a4",
-      "updated_at": "2026-11-25T17:02:49+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56493703696659howtodisplayd-1x6wkjz988ri",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56493703696659howtodisplayd-1x6wkjz988ri",
+      "hash_val": "67d8ab645c4999fb6b139a208eb34b2d3150a97ffcc31f69cef663574b394a6b",
+      "updated_at": "2026-12-01T04:08:56+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56493703696659howtodisplayd-v1mjukswa87d",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56493703696659howtodisplayd-v1mjukswa87d",
       "locale": "en-us"
     },
     "56987330525587": {
@@ -3563,6 +3563,24 @@
       "updated_at": "2026-11-25T17:16:41+00:00",
       "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/57730354923923billingpurcha-ye7r3026yxgw",
       "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/57730354923923billingpurcha-ye7r3026yxgw",
+      "locale": "en-us"
+    },
+    "58092679349907": {
+      "id": 58092679349907,
+      "slug": "58092679349907-How-to-Use-the-25Live-App",
+      "hash_val": "9e3027193fbe6b1013f6200cd2c24647a025acd6ca59bbf5073675c691ede2d8",
+      "updated_at": "2026-11-30T20:36:41+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58092679349907howtousethe25-u89fx4s9ons0",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58092679349907howtousethe25-u89fx4s9ons0",
+      "locale": "en-us"
+    },
+    "57946980891027": {
+      "id": 57946980891027,
+      "slug": "57946980891027-OptiSigns-Meeting-Viewer-for-Zoom",
+      "hash_val": "d382a6e41e86bbfca2a009b013cb966ea4995f69c8e8e9ae4735a0da9a1c8c7c",
+      "updated_at": "2026-11-30T17:51:01+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/57946980891027optisignsmeet-z5qh0i5wh8v5",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/57946980891027optisignsmeet-z5qh0i5wh8v5",
       "locale": "en-us"
     }
   }
