@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-01T19:47:23.603003+00:00",
+  "last_sync": "2026-12-03T00:56:03.932396+00:00",
   "articles": {
     "53216900345875": {
       "id": 53216900345875,
@@ -1470,11 +1470,11 @@
     },
     "360042736794": {
       "id": 360042736794,
-      "slug": "360042736794-How-to-set-an-asset-to-Live-or-Expire-at-specific-time",
-      "hash_val": "502d4d6e873c50d6427865575efe0c6fc1f89224673e1b5012083c611b5590cb",
-      "updated_at": "2026-11-25T17:19:20+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360042736794howtosetanasset-t5zv96up9ei2",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360042736794howtosetanasset-t5zv96up9ei2",
+      "slug": "360042736794-How-to-Set-an-Asset-to-Go-Live-or-Expire-at-a-Specific-Time",
+      "hash_val": "eb917203873a6bc27301698f06700c3945251fb9575ad285d9ff7d78721278a4",
+      "updated_at": "2026-12-02T23:02:29+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360042736794howtosetanasset-2t4k96jhuva7",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360042736794howtosetanasset-2t4k96jhuva7",
       "locale": "en-us"
     },
     "360042143333": {
@@ -1831,10 +1831,10 @@
     "35626165056787": {
       "id": 35626165056787,
       "slug": "35626165056787-How-to-Contact-OptiSigns-Support",
-      "hash_val": "252439bfa71d0438726edc4663c2c452ff6a9b88303d3f66cbae885c3db3b6da",
-      "updated_at": "2026-11-25T17:59:50+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35626165056787howtocontacto-s3q5e4bs5dja",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35626165056787howtocontacto-s3q5e4bs5dja",
+      "hash_val": "787b474b2cd2f94f520f04af8df4a62195ee19044313b424fdc25a5164f0451d",
+      "updated_at": "2026-12-02T20:43:43+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35626165056787howtocontacto-5vw1y110nxwc",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35626165056787howtocontacto-5vw1y110nxwc",
       "locale": "en-us"
     },
     "29838866920211": {
@@ -3568,10 +3568,10 @@
     "58092679349907": {
       "id": 58092679349907,
       "slug": "58092679349907-How-to-Use-the-25Live-App",
-      "hash_val": "9e3027193fbe6b1013f6200cd2c24647a025acd6ca59bbf5073675c691ede2d8",
-      "updated_at": "2026-11-30T20:36:41+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58092679349907howtousethe25-u89fx4s9ons0",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58092679349907howtousethe25-u89fx4s9ons0",
+      "hash_val": "22d77da93d66ca2b296f132ce67b9a6eda1592dd69f5967908ac2d9d917befac",
+      "updated_at": "2026-12-02T22:54:40+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58092679349907howtousethe25-04kf5wvfqoai",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58092679349907howtousethe25-04kf5wvfqoai",
       "locale": "en-us"
     },
     "57946980891027": {

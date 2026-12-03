@@ -3,7 +3,7 @@
 **Article ID:** 35626165056787
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/35626165056787-How-to-Contact-OptiSigns-Support
-**Last Updated:** 2026-11-25T17:59:50+00:00
+**Last Updated:** 2026-12-02T20:43:43+00:00
 ---
 
 **Email Support:** [support@optisigns.com](mailto:support@optisigns.com)
@@ -14,7 +14,7 @@
 
 **WhatsApp Support:** +1 (832) 241-9226
 
-**Phone Support Hours:** 7AM - 7PM US CDT
+**Phone Support Hours:** 9AM - 5PM US CDT
 
 Having trouble with your screens? Try these common [troubleshooting steps](https://links.optisigns.com/pQ4C).
 
