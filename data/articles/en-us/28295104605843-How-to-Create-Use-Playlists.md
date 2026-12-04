@@ -3,10 +3,18 @@
 **Article ID:** 28295104605843
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/28295104605843-How-to-Create-Use-Playlists
-**Last Updated:** 2026-11-25T20:16:44+00:00
+**Last Updated:** 2026-12-03T20:32:10+00:00
 ---
 
 A playlist plays your images, videos, apps, templates and feeds one after another, in the order you choose, on a continuous loop. Build it once in **Playlists**, then push it to as many screens as you like. Any change you make later reaches every screen playing it.
+
+---
+
+## What You'll Need
+
+* An OptiSigns account. Playlists work on every plan, including Free. On the Free plan a playlist holds up to 30 items and 200 MB of content, and adding a playlist inside another playlist needs a paid plan. See [OptiSigns Pricing](https://www.optisigns.com/pricing).
+* Some content to play: uploaded files, apps, templates or feeds. You can also create content from inside the playlist editor.
+* At least one paired screen, if you want to push the playlist right away.
 
 ---
 
@@ -41,6 +49,11 @@ The panel on the right lists your files, folders and other assets. Drag any asse
 
 To create something new without leaving the page, click **New** at the top of the asset panel and choose **Upload Files**, **Apps**, **Templates** or **Feeds**.
 
+|  |
+| --- |
+| **NOTE** |
+| On a custom-branded portal where Templates & Designer is turned off, the **New** menu doesn't show **Templates**. |
+
 To play one playlist inside another, click **Add Playlist** and choose the playlist to add. Adding playlists inside a playlist is available on paid plans. To learn more, see [How to Create and Use Nested Playlists](https://support.optisigns.com/hc/en-us/articles/360043621953-How-to-create-and-use-Nested-Playlists).
 
 |  |
@@ -54,7 +67,7 @@ Drag items up or down to change the order they play in. To jump an item straight
 
 ### Set How Long Each Item Plays
 
-New items play for 20 seconds unless you've set a different default. To change an item's play time, click its duration, type a new number of seconds. The shortest duration is 4 seconds; documents need at least 4 seconds per page.
+New items play for 20 seconds unless you've set a different default. To change an item's play time, click its duration and type a new number of seconds. The shortest duration is 4 seconds; documents need at least 4 seconds per page.
 
 If you change the length of a video, a reset button appears next to its duration. Click it to go back to the default.
 
@@ -70,6 +83,7 @@ To change several items at once, hover over the item numbers and tick the checkb
 Click the gear icon on an item to open **Asset Options**. Here you can change how that one item plays:
 
 * **Transition** - The effect used when this item appears. Leave it on **Use Playlist Default** to follow the playlist's setting.
+* **Adv. playback settings apply to** - Choose which screens play this item. **All** follows the playlist's setting; **Play on** and **Not play on** let you pick screens, or match screens by their tags. Screens that don't match skip the item.
 * **Target tags** - Play the item only on screens with matching tags.
 * **Item Schedule** - Attach a schedule so the item plays only at certain times.
 * **Play Every** - Play the item only once in a set period, such as every 15 minutes, instead of on every loop.
@@ -96,7 +110,7 @@ Default settings apply to every playlist in your account. Click **Playlist Setti
 
 ### Saving Your Changes
 
-There's no Save button to remember. Your playlist saves automatically a few seconds after each change, and the top of the editor shows **Changes Saved**. Use **Undo** and **Redo** at the top of the playlist to step back through recent edits, and **Preview** to watch the playlist play.
+There's no Save button to remember. Your playlist saves automatically a few seconds after each change, and the top of the editor shows **Changes Saved**. Use **Undo** and **Redo** at the top of the playlist (or Ctrl+Z and Ctrl+Y) to step back through recent edits, and **Preview** to watch the playlist play.
 
 ### More Actions
 
@@ -108,7 +122,7 @@ Click the **More actions** menu (three dots) at the top of the playlist for ever
 * **Share Link** - Share the playlist with someone through a link.
 * **Playlist Operation Report** - See a report of activity on the playlist.
 * **Used In** - See which screens, schedules and split screens use this playlist.
-* **Move to Trash** - Delete the playlist. You can restore it from **Trash** for 30 days.
+* **Move to Trash** - Delete the playlist. You can restore it from Trash for 30 days.
 
 ---
 
@@ -116,7 +130,7 @@ Click the **More actions** menu (three dots) at the top of the playlist for ever
 
 When your playlist is ready, click **Push to Screens** at the top of the playlist.
 
-Under **Screens**, choose the screens that should play it. Then choose when it plays:
+Under **Screens**, choose the screens that should play it. A preview of the playlist plays on the right side of the dialog, and you can switch its orientation to see how it fits your screens. Then choose when it plays:
 
 * **Push Now** - Plays the playlist on the selected screens right away.
 * **Schedule** - Starts the playlist at the **Go-Live Date & Time** you choose. Tick **Set expiration time** to also choose when it stops.
@@ -148,6 +162,15 @@ On the Free plan, each playlist holds up to 30 items and 200 MB. Remove items yo
 
 Adding a playlist inside another playlist is a paid-plan feature. Upgrade your plan to use nested playlists.
 
+#### What does the warning bar above my playlist mean?
+
+The editor shows a warning bar when something in the playlist needs attention. The most common ones are:
+
+* **Items need a higher plan** - Some content in the playlist isn't included in your plan. Remove it, or upgrade before you push the playlist.
+* **Expired items** - One or more items have passed their expiration time and no longer play.
+* **Background Music with streaming content** - Background Music may not play while YouTube or other streaming content is playing.
+* **File size above 2 GB** - The playlist's total file size is above 2 GB, so it takes longer to download to your screens. Remove content you no longer need.
+
 #### Why can't I change an item's duration?
 
 Some content sets its own timing, such as MRSS feeds, content from Google Drive, Dropbox and OneDrive, and Content Rotation apps. Their duration can't be edited in the playlist.
@@ -170,14 +193,16 @@ Open the playlist, click the **More actions** menu and choose **Used In**. It li
 
 ---
 
+## Contact Support
+
+Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with playlists.
+
+---
+
 ## Related Articles
 
-* [How to Manage and Edit Your Playlist Settings](https://support.optisigns.com/hc/en-us/articles/28295074995859?ref=related)
-* [How to Create and Use Nested Playlists](https://support.optisigns.com/hc/en-us/articles/360043621953?ref=related)
-* [Creating and Using Schedules with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016981853?ref=related)
-* [Push Contents to your Screens](https://support.optisigns.com/hc/en-us/articles/18988049363859?ref=related)
-* [Feeds and How to Use Them](https://support.optisigns.com/hc/en-us/articles/24338756617747?ref=related)
-
-### That’s all!
-
-OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
+* [How to Manage and Edit Your Playlist Settings](https://support.optisigns.com/hc/en-us/articles/28295074995859)
+* [How to Create and Use Nested Playlists](https://support.optisigns.com/hc/en-us/articles/360043621953)
+* [Creating and Using Schedules with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016981853)
+* [Push Contents to your Screens](https://support.optisigns.com/hc/en-us/articles/18988049363859)
+* [Feeds and How to Use Them](https://support.optisigns.com/hc/en-us/articles/24338756617747)

@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-03T00:56:03.932396+00:00",
+  "last_sync": "2026-12-04T03:29:30.588189+00:00",
   "articles": {
     "53216900345875": {
       "id": 53216900345875,
@@ -463,10 +463,10 @@
     "28295104605843": {
       "id": 28295104605843,
       "slug": "28295104605843-How-to-Create-Use-Playlists",
-      "hash_val": "69365a89776c1eec52c2117c67bb92feeefed7fd8fca56d1d140e79a489948ac",
-      "updated_at": "2026-11-25T20:16:44+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28295104605843howtocreateus-u0qb70aw33l5",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28295104605843howtocreateus-u0qb70aw33l5",
+      "hash_val": "2e704b0aba2490c0dde5b858589f89cf5928d26b3beb25f91ee62e18e195401e",
+      "updated_at": "2026-12-03T20:32:10+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28295104605843howtocreateus-m424xbydaqfr",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28295104605843howtocreateus-m424xbydaqfr",
       "locale": "en-us"
     },
     "28140190892307": {
@@ -715,10 +715,10 @@
     "18823504383891": {
       "id": 18823504383891,
       "slug": "18823504383891-OptiSigns-Getting-Started-Guide",
-      "hash_val": "d36b868c73fcf60b59b2f3419b5bfa50fb1cbe7376af3b4503316afedd9b2ad5",
-      "updated_at": "2026-11-25T17:34:27+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/18823504383891optisignsgett-7jxip2unt7l5",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/18823504383891optisignsgett-7jxip2unt7l5",
+      "hash_val": "853d73c1aa59c8037a1f71ba3693d861f64f182724d89c28df757eccca99602f",
+      "updated_at": "2026-12-03T20:34:50+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/18823504383891optisignsgett-5bxc3d64js3b",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/18823504383891optisignsgett-5bxc3d64js3b",
       "locale": "en-us"
     },
     "18399492388371": {
@@ -778,10 +778,10 @@
     "16364134190355": {
       "id": 16364134190355,
       "slug": "16364134190355-How-to-use-Streaming-App-with-OptiSigns",
-      "hash_val": "b2ad63fd54fb05b3f15eac2b88d80a543b521e93662bf3542ad1aa8d3aed286a",
-      "updated_at": "2026-11-25T17:34:52+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/16364134190355howtousestrea-kfc7yiv379zt",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/16364134190355howtousestrea-kfc7yiv379zt",
+      "hash_val": "b9ab658974c08c91aa9e77f36058492fff06a33c77da157e36b0d02648dd69f8",
+      "updated_at": "2026-12-03T20:24:52+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/16364134190355howtousestrea-fa09ilfhnx41",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/16364134190355howtousestrea-fa09ilfhnx41",
       "locale": "en-us"
     },
     "15861880059283": {
@@ -1119,11 +1119,11 @@
     },
     "1500012522362": {
       "id": 1500012522362,
-      "slug": "1500012522362-How-to-use-the-Web-Scripting-App",
-      "hash_val": "6afb8678241d25db043eca32d754392e59bb1234e6b3201e718c7a59109b812e",
-      "updated_at": "2026-11-25T17:54:56+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500012522362howtousetheweb-9pxodbilxphh",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500012522362howtousetheweb-9pxodbilxphh",
+      "slug": "1500012522362-How-to-Use-the-Web-Scripting-App",
+      "hash_val": "c2341bcb7c236e464358925faacff07abe78c2bf995baa9b929155c1eaf49234",
+      "updated_at": "2026-12-03T20:41:16+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500012522362howtousetheweb-wfvwtol7p7p1",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500012522362howtousetheweb-wfvwtol7p7p1",
       "locale": "en-us"
     },
     "1500010436341": {
@@ -1408,10 +1408,10 @@
     "360047275934": {
       "id": 360047275934,
       "slug": "360047275934-Whitelist-OptiSigns-IP-Addresses-Ports",
-      "hash_val": "bb25b8d5649b695037e883f510b5da86fc4fed97b941921607644d68983df311",
-      "updated_at": "2026-11-25T17:56:36+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360047275934whitelistoptisi-db3wuvb8hgip",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360047275934whitelistoptisi-db3wuvb8hgip",
+      "hash_val": "6a379848eac2ef3ef96942f90edb1999a3562a54a8751ec4592cdd445866e618",
+      "updated_at": "2026-12-03T18:04:36+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360047275934whitelistoptisi-4d6cuwk44lky",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360047275934whitelistoptisi-4d6cuwk44lky",
       "locale": "en-us"
     },
     "360047232054": {
@@ -1831,10 +1831,10 @@
     "35626165056787": {
       "id": 35626165056787,
       "slug": "35626165056787-How-to-Contact-OptiSigns-Support",
-      "hash_val": "787b474b2cd2f94f520f04af8df4a62195ee19044313b424fdc25a5164f0451d",
-      "updated_at": "2026-12-02T20:43:43+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35626165056787howtocontacto-5vw1y110nxwc",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35626165056787howtocontacto-5vw1y110nxwc",
+      "hash_val": "0b61e7837eb5bafb8891ff42bae479603df955f6dae8efe88b9ea2428703d902",
+      "updated_at": "2026-12-03T05:34:42+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35626165056787howtocontacto-annsjszulwy0",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35626165056787howtocontacto-annsjszulwy0",
       "locale": "en-us"
     },
     "29838866920211": {
@@ -2362,10 +2362,10 @@
     "360016981853": {
       "id": 360016981853,
       "slug": "360016981853-Creating-and-Using-Schedules-with-OptiSigns",
-      "hash_val": "7df57ed17810065a7a0766388c81b2bd1f3df0f6e30225e7b9ec16561c8d8710",
-      "updated_at": "2026-11-25T18:03:17+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016981853creatingandusin-zhrtmgf4aghk",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016981853creatingandusin-zhrtmgf4aghk",
+      "hash_val": "fff343b47da717ff553201390a726ee7ddd50fe88696dfd73b29d69b8cb740f3",
+      "updated_at": "2026-12-03T21:04:31+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016981853creatingandusin-9vrchie40oe8",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016981853creatingandusin-9vrchie40oe8",
       "locale": "en-us"
     },
     "360016484473": {
@@ -3568,10 +3568,10 @@
     "58092679349907": {
       "id": 58092679349907,
       "slug": "58092679349907-How-to-Use-the-25Live-App",
-      "hash_val": "22d77da93d66ca2b296f132ce67b9a6eda1592dd69f5967908ac2d9d917befac",
-      "updated_at": "2026-12-02T22:54:40+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58092679349907howtousethe25-04kf5wvfqoai",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58092679349907howtousethe25-04kf5wvfqoai",
+      "hash_val": "c6e123e45d60ff9d1bdf1466254b90ed2b6192fad9e91b182fa6ee842363a6b2",
+      "updated_at": "2026-12-03T20:25:00+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58092679349907howtousethe25-b65cz3wgytzg",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58092679349907howtousethe25-b65cz3wgytzg",
       "locale": "en-us"
     },
     "57946980891027": {
