@@ -3,7 +3,7 @@
 **Article ID:** 360021855653
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360021855653-What-hardware-and-devices-are-supported
-**Last Updated:** 2026-11-25T18:01:03+00:00
+**Last Updated:** 2026-12-04T20:39:51+00:00
 ---
 
 ### You can run OptiSigns on any:
@@ -16,7 +16,7 @@
 * Android or Amazon devices
 * [Windows](https://support.optisigns.com/hc/en-us/articles/360034379293), [Mac](https://support.optisigns.com/hc/en-us/articles/360041501494), [Linux](https://support.optisigns.com/hc/en-us/articles/360034379573) PCs
 * [Raspberry Pi](https://support.optisigns.com/hc/en-us/articles/360034379693)
-* [ChromeOS](https://support.optisigns.com/hc/en-us/articles/360054033374)
+* [ChromeOS](https://support.optisigns.com/hc/en-us/articles/49039295567891-ChromeOS-PWA-Instructions)
 * [BrightSign](https://support.optisigns.com/hc/en-us/articles/5090125683219)
 * [LG Commercial TVs](https://support.optisigns.com/hc/en-us/articles/4414496579475)
 * [Apple TV](https://support.optisigns.com/hc/en-us/articles/6636047009427)
@@ -58,7 +58,7 @@
 * [Windows 7, 8, 10. 32bit or 64bit](https://support.optisigns.com/hc/en-us/articles/360034379293)
 * [Linux all major distros](https://support.optisigns.com/hc/en-us/articles/360034379573) (Ubuntu, Debian, CentOS, Red Hat, etc.)
 * [Raspberry Pi](https://support.optisigns.com/hc/en-us/articles/360034379693) (we recommend Raspberry Pi 3 or newer)
-* [ChromeOS: Chromebox, Chromebit, Chromebooks](https://support.optisigns.com/hc/en-us/articles/360054033374)
+* [ChromeOS: Chromebox, Chromebit, Chromebooks](https://support.optisigns.com/hc/en-us/articles/49039295567891-ChromeOS-PWA-Instructions)
 * [BrightSign](https://support.optisigns.com/hc/en-us/articles/5090125683219)
 * [LG WebOS Signage Commercial TVs](https://support.optisigns.com/hc/en-us/articles/4414496579475)
 * [Roku](https://support.optisigns.com/hc/en-us/articles/360039566974)

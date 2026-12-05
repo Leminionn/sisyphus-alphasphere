@@ -3,7 +3,7 @@
 **Article ID:** 360048914673
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-does-each-option-do
-**Last Updated:** 2026-11-25T17:56:32+00:00
+**Last Updated:** 2026-12-04T20:39:58+00:00
 ---
 
 ### OptiSigns gives you unparalleled customization options for your digital signs with its Edit Screen feature. Each setting will be thoroughly explained to ensure you can effectively manage and customize your digital signage.
@@ -135,7 +135,7 @@ This window provides information about your system in the form of Python lists a
 
 ## More Remote Command Options
 
-Explore more about executing remote commands on Android by [clicking here](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices), and for Windows, [click here.](https://support.optisigns.com/hc/en-us/articles/4408658251027)
+Explore more about executing remote commands on Android by [clicking here](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices), and for Windows, [click here.](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices)
 
 ---
 

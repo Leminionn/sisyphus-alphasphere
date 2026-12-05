@@ -3,7 +3,7 @@
 **Article ID:** 360052827713
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360052827713-How-to-Use-the-Flash-Message-App
-**Last Updated:** 2026-11-25T18:07:09+00:00
+**Last Updated:** 2026-12-04T20:40:06+00:00
 ---
 
 Flash Message App lets you quickly override your screens with a message. This is useful for for quick alerts and announcements.The Flash Message app lets you:
@@ -37,7 +37,7 @@ Select **Flash Message:**
 Set up your Flash Message:
 
 * **Name**: Name of your Flash Message App, this is the name in your asset list and will **not** be displayed on your screens.
-* **Target:** Select the screens you want to target, or screens that has certain tags. Learn more about screens tagging [here](https://support.optisigns.com/hc/en-us/articles/360051746974).
+* **Target:** Select the screens you want to target, or screens that has certain tags. Learn more about screens tagging [here](https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns).
 * **Screens/Tags:** Select the tags or screens you want to target when message is activated.
 * **Content Type:** Select what do you want to display when Flash Message app is activated. You can choose between a single **Asset**, a **Playlist**, or create a **Simple Message**.
 

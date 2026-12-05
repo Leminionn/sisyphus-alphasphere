@@ -3,10 +3,10 @@
 **Article ID:** 19589190970771
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/19589190970771-How-to-use-Secured-Dashboard-App
-**Last Updated:** 2026-11-25T17:34:14+00:00
+**Last Updated:** 2026-12-04T20:39:30+00:00
 ---
 
-Displaying KPIs and reports on the screen is a common use case for enterprise customers, however, companies are using different reporting systems, which makes this a difficult task to accomplish. OptiSigns has delivered a [Web Scripting App](https://support.optisigns.com/hc/en-us/articles/1500012522362) for customers to access their password-protected reporting systems without coding, it also supports Multi-Factor Authentication, for details please follow this [article](https://support.optisigns.com/hc/en-us/articles/19145077187859).
+Displaying KPIs and reports on the screen is a common use case for enterprise customers, however, companies are using different reporting systems, which makes this a difficult task to accomplish. OptiSigns has delivered a [Web Scripting App](https://support.optisigns.com/hc/en-us/articles/1500012522362) for customers to access their password-protected reporting systems without coding, it also supports Multi-Factor Authentication, for details please follow this [article](https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-Use-the-Web-Scripting-App).
 
 Web Scripting App executes the scripts locally on the device, it is the recommended solution for customers to access their reports. However, there are still cases in which customers need another way to execute and display the reports. Below are a few examples. A Secured Dashboard is recommended in these situations.
 
@@ -23,7 +23,7 @@ Secured Dashboard uses the same scripts you recorded when you use the Web Script
 [How to use Web Scripting App – OptiSigns](https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-use-Web-Scripting-App)  
 If you are using MFA, you can follow this document, to get the MFA set up with the token and secret.
 
-[How to use Web Scripting App with 2FA](https://support.optisigns.com/hc/en-us/articles/19145077187859)  
+[How to use Web Scripting App with 2FA](https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-Use-the-Web-Scripting-App)  
 Once the script is tested with Web Scripting App, you can copy it and create the Secured Dashboard App with the same info.
 
 **2. Configure the Secured Dashboard execution**  

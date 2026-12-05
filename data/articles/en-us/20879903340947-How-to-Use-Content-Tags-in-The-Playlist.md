@@ -3,7 +3,7 @@
 **Article ID:** 20879903340947
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/20879903340947-How-to-Use-Content-Tags-in-The-Playlist
-**Last Updated:** 2026-11-25T17:33:56+00:00
+**Last Updated:** 2026-12-04T20:39:33+00:00
 ---
 
 ## Want more control over which assets and tags in your playlist display on your screen? Follow this guide to learn more!
@@ -26,7 +26,7 @@ In your Playlist settings by clicking on the **Cog** icon > Selecting **Advanced
 
 ## **How to Set Up 'Use Asset Default'**
 
-Create a tag for your desired assets in the Files/Assets page. Follow [**this guide**](https://support.optisigns.com/hc/en-us/articles/360056397634-Asset-Tagging-How-does-it-work) to learn more on how to do this.
+Create a tag for your desired assets in the Files/Assets page. Follow [**this guide**](https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns) to learn more on how to do this.
 
 Add all items to the playlist. Follow [**this guide**](https://support.optisigns.com/hc/en-us/articles/28295104605843) if you need more information on this step.
 

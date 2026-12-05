@@ -3,13 +3,13 @@
 **Article ID:** 25607930101907
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/25607930101907-How-to-get-the-most-out-of-your-Digital-Signs
-**Last Updated:** 2026-11-25T17:58:19+00:00
+**Last Updated:** 2026-12-04T20:39:42+00:00
 ---
 
 Here is a quick list of ideas and things you can achieve with OptiSigns to get the most out of your digital signs:
 
 * Besides images and videos, you can also upload any [PDF, PowerPoint, and many other file types](https://support.optisigns.com/hc/en-us/articles/360016342373-What-types-of-files-are-supported)
-* Display a Website. This can be an [ordinary website](https://support.optisigns.com/hc/en-us/articles/360016382473-How-to-use-a-Website-link-with-OptiSigns), a more [advanced website](https://support.optisigns.com/hc/en-us/articles/5149077938835-How-to-use-Advanced-Website-App), a [scrolling website](https://support.optisigns.com/hc/en-us/articles/360056356414-How-to-use-Scrolling-Website-App), or a [website/dashboard requiring a login](https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-use-the-Web-Scripting-App). We can even handle [websites needing 2FA](https://support.optisigns.com/hc/en-us/articles/19145077187859-How-to-use-Web-Scripting-App-with-2FA).
+* Display a Website. This can be an [ordinary website](https://support.optisigns.com/hc/en-us/articles/360016382473-How-to-use-a-Website-link-with-OptiSigns), a more [advanced website](https://support.optisigns.com/hc/en-us/articles/5149077938835-How-to-use-Advanced-Website-App), a [scrolling website](https://support.optisigns.com/hc/en-us/articles/360056356414-How-to-use-Scrolling-Website-App), or a [website/dashboard requiring a login](https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-use-the-Web-Scripting-App). We can even handle [websites needing 2FA](https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-Use-the-Web-Scripting-App).
 * [Add QR Codes](https://support.optisigns.com/hc/en-us/articles/25127398699667-How-to-add-a-QR-Code-in-designs-using-OptiSigns-Canvas) to your screens
 * [Use our Templates](https://support.optisigns.com/hc/en-us/articles/20425113117459) to save time creating content
 * [Use Push to Screens](https://support.optisigns.com/hc/en-us/articles/18988049363859-Push-Contents-to-your-Screens) feature to easily schedule content changes or temporary take over

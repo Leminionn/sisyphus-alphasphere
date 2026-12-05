@@ -3,7 +3,7 @@
 **Article ID:** 360037391854
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360037391854-How-to-Display-Content-From-Websites-That-Require-a-Login
-**Last Updated:** 2026-11-25T17:57:19+00:00
+**Last Updated:** 2026-12-04T20:39:56+00:00
 ---
 
 A lot of the content worth showing on your screens sits behind a login: a project board in Jira, a sales dashboard in Salesforce, a report in Tableau or Power BI. OptiSigns gives you several ways to display it, and each one keeps your screens signed in without anyone standing at the device.
@@ -127,7 +127,7 @@ https://username:password@www.example.com/
 
 ## Signing In on the Device
 
-You can also show a login page in the [Website app](https://support.optisigns.com/hc/en-us/articles/360016382473), then connect a mouse and keyboard to the device and sign in there. On a Fire TV Stick, you can connect them with a [USB hub adaptor](https://support.optisigns.com/hc/en-us/articles/360055080914).
+You can also show a login page in the [Website app](https://support.optisigns.com/hc/en-us/articles/360016382473), then connect a mouse and keyboard to the device and sign in there. On a Fire TV Stick, you can connect them with a [USB hub adaptor](https://support.optisigns.com/hc/en-us/articles/360016174554-How-to-Set-Up-and-Manage-OptiSigns-on-Amazon-FireTV-and-Firesticks).
 
 We recommend this only as a last resort:
 

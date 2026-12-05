@@ -3,7 +3,7 @@
 **Article ID:** 360016981853
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360016981853-Creating-and-Using-Schedules-with-OptiSigns
-**Last Updated:** 2026-12-03T21:04:31+00:00
+**Last Updated:** 2026-12-04T22:27:29+00:00
 ---
 
 A schedule plays the right content at the right time on every screen that uses it.

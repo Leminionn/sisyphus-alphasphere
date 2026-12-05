@@ -3,7 +3,7 @@
 **Article ID:** 27690296225555
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/27690296225555-AI-Camera-App-Quick-Start
-**Last Updated:** 2026-11-25T17:32:58+00:00
+**Last Updated:** 2026-12-04T20:39:47+00:00
 ---
 
 OptiSigns AI Camera app that allows you to use any camera, plug into the device playing OptiSigns Digital Signage player to:
@@ -12,7 +12,7 @@ OptiSigns AI Camera app that allows you to use any camera, plug into the device 
 
 2. Responsively display different content based on demographic of viewers standing in front of your screens.
 
-This feature is supported on [Linux](https://support.optisigns.com/hc/en-us/articles/360034379573-Linux), [Windows](https://support.optisigns.com/hc/en-us/articles/360034379293-Windows), and [Android Device](https://support.optisigns.com/hc/en-us/articles/1500004585601-OptiSigns-Pre-Configured-Android-Device).
+This feature is supported on [Linux](https://support.optisigns.com/hc/en-us/articles/360034379573-Linux), [Windows](https://support.optisigns.com/hc/en-us/articles/360034379293-Windows), and [Android Device](https://support.optisigns.com/hc/en-us/articles/31960461758611-How-to-Order-a-Preconfigured-OptiSigns-Android-Stick).
 
 **Quick start guide to use OptiSigns AI Camera:**
 

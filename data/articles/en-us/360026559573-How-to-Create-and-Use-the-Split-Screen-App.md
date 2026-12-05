@@ -3,7 +3,7 @@
 **Article ID:** 360026559573
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App
-**Last Updated:** 2026-11-25T17:57:39+00:00
+**Last Updated:** 2026-12-04T20:39:54+00:00
 ---
 
 The Split Screen feature in OptiSigns allows you to divide your screen into different zones or regions, enabling a more dynamic display of content. This feature is supported on all platforms except Roku and Apple TV. Commonly referred to as Split Screens, Screen Zones, or Screen Layouts, this guide will walk you through the steps to create and use the split screen app.
@@ -93,7 +93,7 @@ This issue occurs because the **Main Zone** in the Split Screen app does not hav
 
 You can get an idea of what these settings will look like with this image:
 
-For more information on image ratios, see our article on [**Stretch, Zoom, and Fit**](https://support.optisigns.com/hc/en-us/articles/360026610194-Stretch-your-images-document-Stretch-vs-Fit-vs-Zoom-your-content).
+For more information on image ratios, see our article on [**Stretch, Zoom, and Fit**](https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-does-each-option-do).
 
 Please note that these ratios apply to any app, not just images and videos.
 

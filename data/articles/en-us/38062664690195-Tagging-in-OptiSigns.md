@@ -3,7 +3,7 @@
 **Article ID:** 38062664690195
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns
-**Last Updated:** 2026-11-25T17:04:27+00:00
+**Last Updated:** 2026-12-04T20:40:10+00:00
 ---
 
 Tagging is an essential tool for keeping your content and screens organized. They can be applied to any asset to allow for seamless sorting, and applied to screens to help identify screen location, screen type, hardware, and far more.
@@ -75,7 +75,7 @@ Screen tags can also be used by OptiSigns Remote Commands to send direct command
 | **NOTE** |
 | Remote Commands can only be used by **Pro Plus** subscribers or above. |
 
-For more information on how to send Remote Commands via tag, see our article on [**Remote Command Execution**](https://support.optisigns.com/hc/en-us/articles/4408658251027-How-to-use-Remote-Command-Execution-Windows-Linux).
+For more information on how to send Remote Commands via tag, see our article on [**Remote Command Execution**](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices).
 
 ---
 

@@ -3,7 +3,7 @@
 **Article ID:** 22875592994195
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/22875592994195-How-to-Integrate-API-and-Publish-API-Data-via-OptiSync
-**Last Updated:** 2026-11-25T17:33:45+00:00
+**Last Updated:** 2026-12-04T20:39:37+00:00
 ---
 
 ### Integrating your API with OptiSigns has many uses and allows easy display of auto-updating data on your screens. In this guide, we'll walk you through how to connect your API - no software engineering background required.
@@ -257,7 +257,7 @@ If you'd like more detail on API integration use cases, we have several addition
 * [Displaying Event Schedules](https://support.optisigns.com/hc/en-us/articles/33468569218067-How-to-Display-Dynamic-Event-Schedules-Using-OptiSync)
 * [Integrating Toast API Systems](https://support.optisigns.com/hc/en-us/articles/31113088917907-How-to-use-Toast-API-data-with-OptiSigns)
 * Custom RSS Feeds
-* [Dynamic Data-Mapping](https://support.optisigns.com/hc/en-us/articles/4404511767571-How-to-use-Dynamic-Data-Mapping-feature-with-Google-Sheets)
+* [Dynamic Data-Mapping](https://support.optisigns.com/hc/en-us/articles/29217646663187-How-to-Set-Up-Dynamic-Data-Mapping-with-OptiSync)
 
 ---
 

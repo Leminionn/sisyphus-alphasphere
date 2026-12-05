@@ -3,7 +3,7 @@
 **Article ID:** 42436941395475
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/42436941395475-Widgets-in-Designer
-**Last Updated:** 2026-11-25T18:00:33+00:00
+**Last Updated:** 2026-12-04T20:40:17+00:00
 ---
 
 Using Designer, you can add Widgets to make your designs more dynamic. Widgets display complex content from various sources, including other apps, allowing unparalleled customization for your designs.
@@ -242,7 +242,7 @@ Clicking the **Settings** button with it selected brings up these options:
 
 * **Opacity** - Change the opacity of the background color.
 
-**Data Mapping** - Allows mapping of dynamic data sources to your scrolling text element. For more information, see our [**Legacy Data Mapping with Google Sheets**](https://support.optisigns.com/hc/en-us/articles/4404511767571-How-to-use-Dynamic-Data-Mapping-feature-with-Google-Sheets) or [**Legacy Data Mapping with MS Excel**](https://support.optisigns.com/hc/en-us/articles/14997127146387-How-to-use-Dynamic-Data-Mapping-feature-with-Microsoft-365-Excel)article.
+**Data Mapping** - Allows mapping of dynamic data sources to your scrolling text element. For more information, see our [**Data Mapping with Google Sheets**](https://support.optisigns.com/hc/en-us/articles/29838866920211-How-to-add-Google-Sheets-as-a-DataSource-for-OptiSync) or [**Data Mapping with MS Excel**](https://support.optisigns.com/hc/en-us/articles/29863080711059-How-to-add-a-Microsoft-365-Excel-Spreadsheet-as-a-DataSource-for-OptiSync)article.
 
 ---
 
@@ -329,7 +329,7 @@ To customize a Scrolling Vertical widget, select it, then click **Settings**.
 * **Background Color** - Choose the color of the background. Choose between preset colors, colors already used in this design, or through the color picker.
 * **Opacity** - Change the opacity of the background color.
 
-**Data Mapping** - Allows mapping of dynamic data sources to your scrolling vertical element. For more information, see our [**Legacy Data Mapping with Google Sheets**](https://support.optisigns.com/hc/en-us/articles/4404511767571-How-to-use-Dynamic-Data-Mapping-feature-with-Google-Sheets) or [**Legacy Data Mapping with MS Excel**](https://support.optisigns.com/hc/en-us/articles/14997127146387-How-to-use-Dynamic-Data-Mapping-feature-with-Microsoft-365-Excel)article.
+**Data Mapping** - Allows mapping of dynamic data sources to your scrolling vertical element. For more information, see our [**Data Mapping with Google Sheets**](https://support.optisigns.com/hc/en-us/articles/29838866920211-How-to-add-Google-Sheets-as-a-DataSource-for-OptiSync) or [**Data Mapping with MS Excel**](https://support.optisigns.com/hc/en-us/articles/29863080711059-How-to-add-a-Microsoft-365-Excel-Spreadsheet-as-a-DataSource-for-OptiSync)article.
 
 ---
 

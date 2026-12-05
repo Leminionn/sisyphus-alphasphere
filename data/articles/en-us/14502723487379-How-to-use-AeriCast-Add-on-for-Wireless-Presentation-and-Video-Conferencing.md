@@ -3,7 +3,7 @@
 **Article ID:** 14502723487379
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/14502723487379-How-to-use-AeriCast-Add-on-for-Wireless-Presentation-and-Video-Conferencing
-**Last Updated:** 2026-11-25T18:02:10+00:00
+**Last Updated:** 2026-12-04T20:39:26+00:00
 ---
 
 With the AeriCast add-on, you can turn any conference room TV into a digital sign. Aericast also allows user to present from their laptops to those screens without needing cables, dongles or extra hardware.
@@ -14,7 +14,7 @@ It's done in three easy steps:
 
 1. Create AeriCast Wireless Presentation app in your "Files/Assets"
 2. Assign it to your screen
-3. Wirelessly mirror your screen from a [laptop](https://support.optisigns.com/hc/en-us/articles/14502378549907) or [iOS/Android phone, tablet](https://support.optisigns.com/hc/en-us/articles/14557706459283), or begin [AeriCast Add-on wireless conferencing](https://support.optisigns.com/hc/en-us/articles/23030445716883/)
+3. Wirelessly mirror your screen from a [laptop](https://support.optisigns.com/hc/en-us/articles/14502378549907) or [iOS/Android phone, tablet](https://support.optisigns.com/hc/en-us/articles/14502378549907-Present-or-Share-Your-Screen-with-OptiSigns-and-the-AeriCast-Add-on), or begin [AeriCast Add-on wireless conferencing](https://support.optisigns.com/hc/en-us/articles/23030445716883/)
 
 **Note:**  
 All customers can use AeriCast add-on with a 14-day free trial.
@@ -71,7 +71,7 @@ Alternatively, you can put the AeriCast Wireless Presentation asset in the **bot
 ### 3. How to present your screen or start AeriCast Add-on
 
 * If you want to know how to present your laptop, click [here](https://support.optisigns.com/hc/en-us/articles/14502378549907).
-* If you want to know how to present your phone or tablet, click [here](https://support.optisigns.com/hc/en-us/articles/14557706459283).
+* If you want to know how to present your phone or tablet, click [here](https://support.optisigns.com/hc/en-us/articles/14502378549907-Present-or-Share-Your-Screen-with-OptiSigns-and-the-AeriCast-Add-on).
 
 ### **That's it!**
 

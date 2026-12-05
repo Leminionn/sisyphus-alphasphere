@@ -3,7 +3,7 @@
 **Article ID:** 360058936513
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360058936513-Advanced-Proof-of-Play-or-Playback-report
-**Last Updated:** 2026-11-25T17:55:57+00:00
+**Last Updated:** 2026-12-04T20:40:08+00:00
 ---
 
 With OptiSigns you can enable tracking of playback of your contents.
@@ -59,8 +59,8 @@ You can now go to Analytics tab to view the report.
 
 This step is optional, but it's usually useful for you to set tags for your screens and assets it will make reporting, grouping data later on easier.
 
-* To set Tags for Screens, just go to Screens tab, Edit your screens and type in Tags. [Read this article for more details.](https://support.optisigns.com/hc/en-us/articles/360051746974)
-* To set Tags for Assets, just go to Files/Assets tab, select the Assets and click the tags button, then type in your tags. [Read this article for more details.](https://support.optisigns.com/hc/en-us/articles/360056397634)
+* To set Tags for Screens, just go to Screens tab, Edit your screens and type in Tags. [Read this article for more details.](https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns)
+* To set Tags for Assets, just go to Files/Assets tab, select the Assets and click the tags button, then type in your tags. [Read this article for more details.](https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns)
 
 You can changes, update your tags any time and use them right away in report, data export.  
 If you change, update tags; data, report that already exported will not have the changes, but you can re-run the report, data export to include the new tagging changes.

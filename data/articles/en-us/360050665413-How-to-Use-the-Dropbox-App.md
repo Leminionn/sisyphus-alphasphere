@@ -3,7 +3,7 @@
 **Article ID:** 360050665413
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360050665413-How-to-Use-the-Dropbox-App
-**Last Updated:** 2026-11-30T20:39:35+00:00
+**Last Updated:** 2026-12-04T20:40:03+00:00
 ---
 
 With the Dropbox app, you can play the images, videos and documents in a Dropbox folder on your screens. When you add, change or remove a file in Dropbox, your screens update too, so your team can change what's on screen without signing in to OptiSigns.
@@ -129,7 +129,7 @@ To switch an existing Dropbox app to another account, open the app and click its
 The Dropbox app syncs these file types, as long as their type is turned on under **File types**:
 
 * **Images** - Including **JPG**, **PNG**, **GIF**, **BMP**, **SVG**, **TIFF** and **WEBP**
-* **Videos** - Including **MP4**, **MOV**, **M4V**, **MKV**, **WEBM** and **AVI**. **WMV** isn't supported. For the best compatibility, we recommend MP4 videos encoded in **H.264**. If a video won't play, see [How to re-encode video files](https://support.optisigns.com/hc/en-us/articles/360042143753).
+* **Videos** - Including **MP4**, **MOV**, **M4V**, **MKV**, **WEBM** and **AVI**. **WMV** isn't supported. For the best compatibility, we recommend MP4 videos encoded in **H.264**. If a video won't play, see [How to re-encode video files](https://support.optisigns.com/hc/en-us/articles/360038992973-Video-Codec-or-Video-Playback-Issues-and-How-to-Re-encode-Videos).
 * **Documents** - **PDF**, **PowerPoint** (PPT, PPTX), **Word** (DOC, DOCX, ODT) and **Excel** (XLS, XLSX, ODS)
 
 Some limits to keep in mind:

@@ -3,7 +3,7 @@
 **Article ID:** 40147900639891
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/40147900639891-OptiStick-Troubleshooting-Guide
-**Last Updated:** 2026-11-25T17:04:18+00:00
+**Last Updated:** 2026-12-04T20:40:12+00:00
 ---
 
 If you’ve got an OptiStick Player and you’re having issues, you’ve come to the right place. For first time setup, see our article on how to [Set Up the OptiStick Player](https://support.optisigns.com/hc/en-us/articles/27267311796243-OptiSigns-OptiStick-Digital-Signage-Player).
@@ -209,7 +209,6 @@ To display a website as you would see it on a Desktop or PC, change Device Scali
 For more information, see the relevant article on Device Scaling:
 
 * [**Gen 3 Device Scaling**](https://support.optisigns.com/hc/en-us/articles/28026588373139-How-to-Fix-The-Scaling-Issue-on-OptiSigns-Android-Device-Gen-3)
-* [**Gen 2 Device Scaling**](https://support.optisigns.com/hc/en-us/articles/27607906766483-How-to-Fix-The-Scaling-Issue-on-OptiSigns-Android-Device)
 
 ### Designer or Template Sizing Issues
 

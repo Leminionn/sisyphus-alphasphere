@@ -3,10 +3,10 @@
 **Article ID:** 21449362442003
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/21449362442003-Update-OptiSigns-player-on-OptiSigns-Pro-Player-Gen-2-via-script
-**Last Updated:** 2026-11-25T18:03:01+00:00
+**Last Updated:** 2026-12-04T20:39:35+00:00
 ---
 
-If your Pro Player looks like the image below, read on. If it does not, read on [**Remote Commands for the OptiSigns Pro Player (Gen 3)**](https://support.optisigns.com/hc/en-us/articles/4408658251027-How-to-use-Remote-Command-Execution-Windows-Linux).
+If your Pro Player looks like the image below, read on. If it does not, read on [**Remote Commands for the OptiSigns Pro Player (Gen 3)**](https://support.optisigns.com/hc/en-us/articles/35577511423635-OptiSigns-Pro-Player-Advanced-Features).
 
 ## OptiSigns Pro Player Gen 2 Commands
 
