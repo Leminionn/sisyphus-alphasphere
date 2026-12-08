@@ -3,16 +3,16 @@
 **Article ID:** 360025661053
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360025661053-How-Can-I-Remove-Delete-Uploaded-Files-or-Assets
-**Last Updated:** 2026-11-25T16:56:10+00:00
+**Last Updated:** 2026-12-07T23:07:06+00:00
 ---
 
 1. Hover the mouse on the asset in the **Files/Assets** tab.
 2. Click the vertical **⋮ icon** on the asset/file you'd like to remove.
-3. Click **Delete.**
+3. Click **Move to Trash**.
 
-**Can I recover my deleted files? Does the app have a trash bin or recycle bin?**
+**Can I recover my deleted files?**
 
-No. Once the file is deleted, it's completely deleted from our servers and cannot be recovered. Please carefully consider your files and assets before deleting them from your account.
+Yes. Deleted files go to Trash, where you can restore them for 30 days. See [How to Use Trash to Restore Deleted Content](https://support.optisigns.com/hc/en-us/articles/58353855836307).
 
 ---
 

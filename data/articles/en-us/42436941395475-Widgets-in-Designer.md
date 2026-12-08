@@ -3,7 +3,7 @@
 **Article ID:** 42436941395475
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/42436941395475-Widgets-in-Designer
-**Last Updated:** 2026-12-04T20:40:17+00:00
+**Last Updated:** 2026-12-07T20:01:44+00:00
 ---
 
 Using Designer, you can add Widgets to make your designs more dynamic. Widgets display complex content from various sources, including other apps, allowing unparalleled customization for your designs.

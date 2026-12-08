@@ -3,7 +3,7 @@
 **Article ID:** 35626165056787
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/35626165056787-How-to-Contact-OptiSigns-Support
-**Last Updated:** 2026-12-03T05:34:42+00:00
+**Last Updated:** 2026-12-07T18:21:48+00:00
 ---
 
 **Email Support:** [support@optisigns.com](mailto:support@optisigns.com)

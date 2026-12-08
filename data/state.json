@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-07T11:57:52.944642+00:00",
+  "last_sync": "2026-12-08T13:35:59.501153+00:00",
   "articles": {
     "53216900345875": {
       "id": 53216900345875,
@@ -832,10 +832,10 @@
     "13097501958291": {
       "id": 13097501958291,
       "slug": "13097501958291-OptiSigns-IoT-Sensor-Add-on-Quick-Start",
-      "hash_val": "f67c8455cfe1dfb2c870ac76daec6a71695f5998bb7ed15ce453c7d5c89ab16e",
-      "updated_at": "2026-11-25T17:53:21+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/13097501958291optisignsiots-qm7pc2f2diqj",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/13097501958291optisignsiots-qm7pc2f2diqj",
+      "hash_val": "0b8c995cfa6c4df3a0dee6d16988c97bd85b85ed38bb4c7cba65f5437d7f39d6",
+      "updated_at": "2026-12-07T21:30:16+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/13097501958291optisignsiots-lsl5ib7xaaok",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/13097501958291optisignsiots-lsl5ib7xaaok",
       "locale": "en-us"
     },
     "12947300131731": {
@@ -1246,10 +1246,10 @@
     "1500000493782": {
       "id": 1500000493782,
       "slug": "1500000493782-Billing-Changing-Plans-or-Screen-Counts",
-      "hash_val": "67e9ae3bb70f3d053f03c340b9f04dd3020f0dbb15f84be6397255d51aa31264",
-      "updated_at": "2026-11-25T17:55:39+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500000493782billingchangin-hl2hy2ti56bp",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500000493782billingchangin-hl2hy2ti56bp",
+      "hash_val": "35f1855305bd225e01f63a542426e5d4b3423933065cb6ca55f59a60243a50ec",
+      "updated_at": "2026-12-07T21:28:22+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500000493782billingchangin-oow3a6d7hw8x",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500000493782billingchangin-oow3a6d7hw8x",
       "locale": "en-us"
     },
     "1500000485202": {
@@ -1336,10 +1336,10 @@
     "360055486554": {
       "id": 360055486554,
       "slug": "360055486554-Remotely-Control-and-Command-OptiSigns-Devices",
-      "hash_val": "9daa01b2fa2f4261284607b5d77e146acbf8fea8bcd61aeb4123965213875cf0",
-      "updated_at": "2026-11-25T17:56:12+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360055486554remotelycontrol-9ni1tm02wcip",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360055486554remotelycontrol-9ni1tm02wcip",
+      "hash_val": "c77361d0fe6b7d0a48be53df59f2988f617a9a9c5d4ffe702cb2f34857c7c011",
+      "updated_at": "2026-12-07T21:34:27+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360055486554remotelycontrol-2mo1ztdymdka",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360055486554remotelycontrol-2mo1ztdymdka",
       "locale": "en-us"
     },
     "360057146573": {
@@ -1615,10 +1615,10 @@
     "360025661053": {
       "id": 360025661053,
       "slug": "360025661053-How-Can-I-Remove-Delete-Uploaded-Files-or-Assets",
-      "hash_val": "4949b3f484044135d8acba2b3e402472b7b632f92c053d75d5cc02ca9340af12",
-      "updated_at": "2026-11-25T16:56:10+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360025661053howcaniremovede-ox59d4vedx3s",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360025661053howcaniremovede-ox59d4vedx3s",
+      "hash_val": "555b1de3eb7d1d99c3329093a28cf183d151b393672c9a12f8623e8ca8cfa988",
+      "updated_at": "2026-12-07T23:07:06+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360025661053howcaniremovede-t39zsaypttue",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360025661053howcaniremovede-t39zsaypttue",
       "locale": "en-us"
     },
     "360025626853": {
@@ -1831,10 +1831,10 @@
     "35626165056787": {
       "id": 35626165056787,
       "slug": "35626165056787-How-to-Contact-OptiSigns-Support",
-      "hash_val": "0b61e7837eb5bafb8891ff42bae479603df955f6dae8efe88b9ea2428703d902",
-      "updated_at": "2026-12-03T05:34:42+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35626165056787howtocontacto-annsjszulwy0",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35626165056787howtocontacto-annsjszulwy0",
+      "hash_val": "152c04b199ea5a6ae7564395371a5709cc288c738435d195fa08a5d520cd258b",
+      "updated_at": "2026-12-07T18:21:48+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35626165056787howtocontacto-7yd18mml98ta",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35626165056787howtocontacto-7yd18mml98ta",
       "locale": "en-us"
     },
     "29838866920211": {
@@ -1858,10 +1858,10 @@
     "17639078588691": {
       "id": 17639078588691,
       "slug": "17639078588691-Cancel-Pause-or-Downgrade-Your-Subscription",
-      "hash_val": "9da1e4cb2552d2a960a444c8dbbf9f28181ed47d2a9163d5d36a04dbf2abc4f8",
-      "updated_at": "2026-11-25T17:59:59+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/17639078588691cancelpauseor-5n4jyl2cwbkm",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/17639078588691cancelpauseor-5n4jyl2cwbkm",
+      "hash_val": "8f6e4b95422b7b01aa88340da6582bc5adacd53cfb3c4eed5c5634c8c0749e5a",
+      "updated_at": "2026-12-07T21:25:45+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/17639078588691cancelpauseor-hcjy1z7gbwir",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/17639078588691cancelpauseor-hcjy1z7gbwir",
       "locale": "en-us"
     },
     "6636047009427": {
@@ -1939,10 +1939,10 @@
     "42436941395475": {
       "id": 42436941395475,
       "slug": "42436941395475-Widgets-in-Designer",
-      "hash_val": "4e438f687161f025dbda76f011ddbac7abc9f8250b43d838dd87b56bc71f8a96",
-      "updated_at": "2026-12-04T20:40:17+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/42436941395475widgetsindesi-mxkrfhmok1hn",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/42436941395475widgetsindesi-mxkrfhmok1hn",
+      "hash_val": "9436fbf9d9dc9f7407c9dc143f84af460ad85cdb48815a36f8d4e4c60eec8076",
+      "updated_at": "2026-12-07T20:01:44+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/42436941395475widgetsindesi-13mfy8ray527",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/42436941395475widgetsindesi-13mfy8ray527",
       "locale": "en-us"
     },
     "33468569218067": {
@@ -1957,10 +1957,10 @@
     "17129313173395": {
       "id": 17129313173395,
       "slug": "17129313173395-Billing-for-Multiple-Locations-Sub-Accounts-and-Team-Billing",
-      "hash_val": "6a73b2aab603379ab4ebbf0b1b864ab3a8119d50b8f1eaa43798edd59edae482",
-      "updated_at": "2026-11-25T18:00:42+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/17129313173395billingformul-sqne8my541ej",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/17129313173395billingformul-sqne8my541ej",
+      "hash_val": "23b542af061be7731648fb3245211434840952a8a3d31e58467ad59425ca60fe",
+      "updated_at": "2026-12-07T18:55:03+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/17129313173395billingformul-p0jpejxm3ael",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/17129313173395billingformul-p0jpejxm3ael",
       "locale": "en-us"
     },
     "14726570281875": {
@@ -2011,10 +2011,10 @@
     "360021855653": {
       "id": 360021855653,
       "slug": "360021855653-What-hardware-and-devices-are-supported",
-      "hash_val": "4ef0a4caa1ea9548412e6ea805525afc3d90f6b237b9e235e5a69c6f2bfa9f1d",
-      "updated_at": "2026-12-04T20:39:51+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360021855653whathardwareand-0ssf562zdk93",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360021855653whathardwareand-0ssf562zdk93",
+      "hash_val": "d2824380ddadd18fab0194b476533b9f160b1671603a1a676327d2a01eaf4fa4",
+      "updated_at": "2026-12-07T17:10:39+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360021855653whathardwareand-llodz189iul6",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360021855653whathardwareand-llodz189iul6",
       "locale": "en-us"
     },
     "360019588654": {
@@ -2173,10 +2173,10 @@
     "34087061669523": {
       "id": 34087061669523,
       "slug": "34087061669523-Amazon-Signage-Devices-Signage-Sticks-and-Signage-Displays",
-      "hash_val": "9710e51256325e22e28f55ced5b99805112d040df8cc72fca2e662cca731bd20",
-      "updated_at": "2026-11-25T18:02:06+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/34087061669523amazonsignage-2spv66yum3u7",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/34087061669523amazonsignage-2spv66yum3u7",
+      "hash_val": "667b72345faaa726ed884b89ad51e194128176a2e216594a9d20586eb8bf9d51",
+      "updated_at": "2026-12-07T17:12:08+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/34087061669523amazonsignage-p01gnqkyjrof",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/34087061669523amazonsignage-p01gnqkyjrof",
       "locale": "en-us"
     },
     "14502723487379": {
@@ -2254,10 +2254,10 @@
     "35577511423635": {
       "id": 35577511423635,
       "slug": "35577511423635-OptiSigns-Pro-Player-Advanced-Features",
-      "hash_val": "f4538d1334997d0b696bc601c6bb16099354130c09511f8cc58b228d031b7061",
-      "updated_at": "2026-11-25T18:02:36+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35577511423635optisignsprop-xqb7wzfaccr5",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35577511423635optisignsprop-xqb7wzfaccr5",
+      "hash_val": "cfaaa3a9eb7cd31b9fc2ad03eb1ea26f63b11ee129b9c3be9d7c159f22e0922f",
+      "updated_at": "2026-12-07T21:32:17+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35577511423635optisignsprop-gdb19m43tz9b",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35577511423635optisignsprop-gdb19m43tz9b",
       "locale": "en-us"
     },
     "14502378549907": {
@@ -2380,10 +2380,10 @@
     "32129032857875": {
       "id": 32129032857875,
       "slug": "32129032857875-Where-to-Buy-OptiSigns-Devices",
-      "hash_val": "72895aa314dc147ea722aa414b4cfd9e2518f446687b6b1a9b243cd61995643f",
-      "updated_at": "2026-11-25T18:03:24+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/32129032857875wheretobuyopt-45d5dvbbe503",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/32129032857875wheretobuyopt-45d5dvbbe503",
+      "hash_val": "a623d4bd107438b9758e038610dfe6a494999eab60d5e0040d401f9d38a3d1ec",
+      "updated_at": "2026-12-07T17:13:19+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/32129032857875wheretobuyopt-m2h1kh8oobpw",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/32129032857875wheretobuyopt-m2h1kh8oobpw",
       "locale": "en-us"
     },
     "11784310183571": {
@@ -2614,10 +2614,10 @@
     "6604468198291": {
       "id": 6604468198291,
       "slug": "6604468198291-How-to-Use-the-CAP-Alert-App",
-      "hash_val": "df8a274662e3a6382b13a3e6417d6eb3bcffdee2e48ef3f0d309f960863d1389",
-      "updated_at": "2026-11-25T18:12:16+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/6604468198291howtousethecap-30qegom8e4tb",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/6604468198291howtousethecap-30qegom8e4tb",
+      "hash_val": "e9425143d4683f728f0bf3da643cdcccbc171c8f197f24d691ddd56dc6addf6c",
+      "updated_at": "2026-12-07T19:12:10+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/6604468198291howtousethecap-i25awlwkovdb",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/6604468198291howtousethecap-i25awlwkovdb",
       "locale": "en-us"
     },
     "6091289267475": {
@@ -3208,19 +3208,19 @@
     "360041222994": {
       "id": 360041222994,
       "slug": "360041222994-How-to-Use-the-CountUp-App",
-      "hash_val": "bdb0d86e0807622924af7f5d5ed520af3a3f2b6e5ff7feea4c1fc34192d551ab",
-      "updated_at": "2026-11-25T18:08:55+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041222994howtousethecoun-7j0p4pn49a2a",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041222994howtousethecoun-7j0p4pn49a2a",
+      "hash_val": "bff38d22d74263f08a63728cc6d2d115469a0bcfe4770221a6422d002b223e9e",
+      "updated_at": "2026-12-07T18:20:38+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041222994howtousethecoun-4x0jiztf376k",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041222994howtousethecoun-4x0jiztf376k",
       "locale": "en-us"
     },
     "360041638433": {
       "id": 360041638433,
       "slug": "360041638433-How-to-Use-the-CountDown-App",
-      "hash_val": "a5f7619a65ec57fb71c962c23bcc093298471ab23a4439643f50dc25597f7e5a",
-      "updated_at": "2026-11-25T18:08:59+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041638433howtousethecoun-7asqvpjv6dwm",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041638433howtousethecoun-7asqvpjv6dwm",
+      "hash_val": "d30fd4e0edb91c0b9ce61985c9b91b94bdab24cf0d2640fe1b0fe58bf562485c",
+      "updated_at": "2026-12-07T20:02:09+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041638433howtousethecoun-7lsw325ik6up",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041638433howtousethecoun-7lsw325ik6up",
       "locale": "en-us"
     },
     "360041481553": {
@@ -3406,10 +3406,10 @@
     "54095075680275": {
       "id": 54095075680275,
       "slug": "54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing",
-      "hash_val": "03481550d64f8910410cb9ce43998bf1eea999d2a93882499db85099878115fa",
-      "updated_at": "2026-11-25T18:11:48+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/54095075680275optidevaddonf-nhrpzdlhl7nr",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/54095075680275optidevaddonf-nhrpzdlhl7nr",
+      "hash_val": "b269cf13c02899d8079103d4840f786a45e8584e7cf0ddabe342c365c53f4934",
+      "updated_at": "2026-12-07T21:27:07+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/54095075680275optidevaddonf-avn2cl6fpzoh",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/54095075680275optidevaddonf-avn2cl6fpzoh",
       "locale": "en-us"
     },
     "55450681344915": {
@@ -3581,6 +3581,15 @@
       "updated_at": "2026-11-30T17:51:01+00:00",
       "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/57946980891027optisignsmeet-z5qh0i5wh8v5",
       "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/57946980891027optisignsmeet-z5qh0i5wh8v5",
+      "locale": "en-us"
+    },
+    "58353855836307": {
+      "id": 58353855836307,
+      "slug": "58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content",
+      "hash_val": "f5465b37917f898edc4c479c2f65cb0597e6416c7cdfb7e91b31c675275344b6",
+      "updated_at": "2026-12-07T23:06:29+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58353855836307howtousetrash-q2fvs6c5iljs",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58353855836307howtousetrash-q2fvs6c5iljs",
       "locale": "en-us"
     }
   }
