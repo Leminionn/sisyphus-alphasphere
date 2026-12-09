@@ -3,7 +3,7 @@
 **Article ID:** 35577511423635
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/35577511423635-OptiSigns-Pro-Player-Advanced-Features
-**Last Updated:** 2026-12-07T21:32:17+00:00
+**Last Updated:** 2026-12-08T23:31:51+00:00
 ---
 
 The [OptiSigns Pro Digital Signage Player](https://shop.optisigns.com/collections/shop-page/products/optisigns-digital-signage-player) and the [OptiSigns ProMax Player](https://shop.optisigns.com/products/optisigns-promax-signage-player) do more than play your content. This article covers the advanced tools: scheduled software updates, the device's About screen and network settings, the system terminal, SSH and a factory reset. For the player's everyday features, see [OptiSigns Pro Digital Signage Player](https://support.optisigns.com/hc/en-us/articles/32272215514131).

@@ -3,7 +3,7 @@
 **Article ID:** 18823504383891
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide
-**Last Updated:** 2026-12-04T22:33:40+00:00
+**Last Updated:** 2026-12-08T23:06:48+00:00
 ---
 
 ---

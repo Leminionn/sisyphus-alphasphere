@@ -3,7 +3,7 @@
 **Article ID:** 17639078588691
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/17639078588691-Cancel-Pause-or-Downgrade-Your-Subscription
-**Last Updated:** 2026-12-07T21:25:45+00:00
+**Last Updated:** 2026-12-08T23:28:29+00:00
 ---
 
 You can change your subscription at any time from **Subscription Plan** in your account settings. To pause for the off season, lower your number of screens so you pay only for the screens you keep. To downgrade, switch to the Free plan and keep your account with up to 3 screens. To cancel, click **Cancel Subscription**: your plan stays active until the end of your billing period, and you can undo it until then.

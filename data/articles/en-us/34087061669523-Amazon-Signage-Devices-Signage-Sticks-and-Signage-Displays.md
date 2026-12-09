@@ -3,7 +3,7 @@
 **Article ID:** 34087061669523
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/34087061669523-Amazon-Signage-Devices-Signage-Sticks-and-Signage-Displays
-**Last Updated:** 2026-12-07T17:12:08+00:00
+**Last Updated:** 2026-12-08T23:09:28+00:00
 ---
 
 The [Amazon Signage Stick](https://www.amazon.com/dp/B0D4FCG9MX/ref=pmkt_cms105_web) and the [Amazon Signage Display](https://link.amazon/B07txRhCC) both run OptiSigns. You don't install OptiSigns from an app store on these devices. Instead, you choose OptiSigns as the content management system (CMS) in Amazon Signage Manager, and Amazon installs the app for you.

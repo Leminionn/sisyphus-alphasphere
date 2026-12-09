@@ -3,7 +3,7 @@
 **Article ID:** 58092679349907
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App
-**Last Updated:** 2026-12-03T20:25:00+00:00
+**Last Updated:** 2026-12-08T22:59:42+00:00
 ---
 
 With the 25Live app, it's possible to display the published events from your CollegeNET 25Live calendar on your digital signs. Show a campus-wide agenda, the day's schedule for one room, or a sign beside a room's door that shows whether it's free right now. The app refreshes on its own, so your screens stay current as events change.

@@ -3,7 +3,7 @@
 **Article ID:** 32129032857875
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/32129032857875-Where-to-Buy-OptiSigns-Devices
-**Last Updated:** 2026-12-07T17:13:19+00:00
+**Last Updated:** 2026-12-08T23:26:03+00:00
 ---
 
 You can buy every OptiSigns device from your OptiSigns account, and most of them from the OptiSigns Store and Amazon too. Here's where to buy each one, and which option we recommend for your country.

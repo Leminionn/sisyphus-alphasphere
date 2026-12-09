@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-08T13:35:59.501153+00:00",
+  "last_sync": "2026-12-09T15:20:12.048482+00:00",
   "articles": {
     "53216900345875": {
       "id": 53216900345875,
@@ -463,10 +463,10 @@
     "28295104605843": {
       "id": 28295104605843,
       "slug": "28295104605843-How-to-Create-Use-Playlists",
-      "hash_val": "f2fd853863cb1f12d21ac5ac5fd84c510a3ceb6b8cdef06ebcd790ff47ccf2cc",
-      "updated_at": "2026-12-04T22:31:36+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28295104605843howtocreateus-t2foba9xuqn4",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28295104605843howtocreateus-t2foba9xuqn4",
+      "hash_val": "27394d6b8838f62679e4636d42cff955746dd8eae64529a7bc7fd3fad0d6e80b",
+      "updated_at": "2026-12-08T23:02:56+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28295104605843howtocreateus-6igoueawwqfk",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28295104605843howtocreateus-6igoueawwqfk",
       "locale": "en-us"
     },
     "28140190892307": {
@@ -715,10 +715,10 @@
     "18823504383891": {
       "id": 18823504383891,
       "slug": "18823504383891-OptiSigns-Getting-Started-Guide",
-      "hash_val": "c0927dff99ccbdf72be7869d3174b4f9b91ac00d0eb3852bcc550701d0f77088",
-      "updated_at": "2026-12-04T22:33:40+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/18823504383891optisignsgett-9z3idv12nzmz",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/18823504383891optisignsgett-9z3idv12nzmz",
+      "hash_val": "dc79486d34ac131deb0ee875814c416c3e66bf7751d6eda613ba38aaf84cf108",
+      "updated_at": "2026-12-08T23:06:48+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/18823504383891optisignsgett-hi56rbuqh6pe",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/18823504383891optisignsgett-hi56rbuqh6pe",
       "locale": "en-us"
     },
     "18399492388371": {
@@ -778,10 +778,10 @@
     "16364134190355": {
       "id": 16364134190355,
       "slug": "16364134190355-How-to-use-Streaming-App-with-OptiSigns",
-      "hash_val": "1e5ef6d7306ddca1eaca6f6a3bc7be1eecae5e8022ae341bbf37b88b3e70a049",
-      "updated_at": "2026-12-04T22:32:54+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/16364134190355howtousestrea-fshi3c1zu1or",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/16364134190355howtousestrea-fshi3c1zu1or",
+      "hash_val": "472ad3596e8646fdf112d1a1d980b5f772461a63444c22f1750109f15845ab9b",
+      "updated_at": "2026-12-08T23:04:56+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/16364134190355howtousestrea-da3vjuof91np",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/16364134190355howtousestrea-da3vjuof91np",
       "locale": "en-us"
     },
     "15861880059283": {
@@ -1858,10 +1858,10 @@
     "17639078588691": {
       "id": 17639078588691,
       "slug": "17639078588691-Cancel-Pause-or-Downgrade-Your-Subscription",
-      "hash_val": "8f6e4b95422b7b01aa88340da6582bc5adacd53cfb3c4eed5c5634c8c0749e5a",
-      "updated_at": "2026-12-07T21:25:45+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/17639078588691cancelpauseor-hcjy1z7gbwir",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/17639078588691cancelpauseor-hcjy1z7gbwir",
+      "hash_val": "f6ecd1e8b223defdecf1f6e1aae66fecaf390e99502a1d270e76d66faf535ee1",
+      "updated_at": "2026-12-08T23:28:29+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/17639078588691cancelpauseor-511jtsvvxvbw",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/17639078588691cancelpauseor-511jtsvvxvbw",
       "locale": "en-us"
     },
     "6636047009427": {
@@ -2173,10 +2173,10 @@
     "34087061669523": {
       "id": 34087061669523,
       "slug": "34087061669523-Amazon-Signage-Devices-Signage-Sticks-and-Signage-Displays",
-      "hash_val": "667b72345faaa726ed884b89ad51e194128176a2e216594a9d20586eb8bf9d51",
-      "updated_at": "2026-12-07T17:12:08+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/34087061669523amazonsignage-p01gnqkyjrof",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/34087061669523amazonsignage-p01gnqkyjrof",
+      "hash_val": "d67b4eb8ca4991ae5cc7e28e2e33da0b38dd39e714d93c96efa6787561bf096d",
+      "updated_at": "2026-12-08T23:09:28+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/34087061669523amazonsignage-syewidl9uwwt",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/34087061669523amazonsignage-syewidl9uwwt",
       "locale": "en-us"
     },
     "14502723487379": {
@@ -2254,10 +2254,10 @@
     "35577511423635": {
       "id": 35577511423635,
       "slug": "35577511423635-OptiSigns-Pro-Player-Advanced-Features",
-      "hash_val": "cfaaa3a9eb7cd31b9fc2ad03eb1ea26f63b11ee129b9c3be9d7c159f22e0922f",
-      "updated_at": "2026-12-07T21:32:17+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35577511423635optisignsprop-gdb19m43tz9b",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35577511423635optisignsprop-gdb19m43tz9b",
+      "hash_val": "b8cf36607359edf56c165f079e731ab4c750f530530af6454c30127d3db36129",
+      "updated_at": "2026-12-08T23:31:51+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35577511423635optisignsprop-3zddv8676wkg",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35577511423635optisignsprop-3zddv8676wkg",
       "locale": "en-us"
     },
     "14502378549907": {
@@ -2380,10 +2380,10 @@
     "32129032857875": {
       "id": 32129032857875,
       "slug": "32129032857875-Where-to-Buy-OptiSigns-Devices",
-      "hash_val": "a623d4bd107438b9758e038610dfe6a494999eab60d5e0040d401f9d38a3d1ec",
-      "updated_at": "2026-12-07T17:13:19+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/32129032857875wheretobuyopt-m2h1kh8oobpw",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/32129032857875wheretobuyopt-m2h1kh8oobpw",
+      "hash_val": "17fe63ee6055f30cdb830366e3120c07fda44e0029a88e3a5f276f44a33d7f75",
+      "updated_at": "2026-12-08T23:26:03+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/32129032857875wheretobuyopt-90vyph9746sm",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/32129032857875wheretobuyopt-90vyph9746sm",
       "locale": "en-us"
     },
     "11784310183571": {
@@ -2614,10 +2614,10 @@
     "6604468198291": {
       "id": 6604468198291,
       "slug": "6604468198291-How-to-Use-the-CAP-Alert-App",
-      "hash_val": "e9425143d4683f728f0bf3da643cdcccbc171c8f197f24d691ddd56dc6addf6c",
-      "updated_at": "2026-12-07T19:12:10+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/6604468198291howtousethecap-i25awlwkovdb",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/6604468198291howtousethecap-i25awlwkovdb",
+      "hash_val": "a224f402692ffcd4c83464f5a5342aa6fdaab27acf2e42d6990af8a996dd2f6c",
+      "updated_at": "2026-12-08T23:13:54+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/6604468198291howtousethecap-dgete8vw1gd7",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/6604468198291howtousethecap-dgete8vw1gd7",
       "locale": "en-us"
     },
     "6091289267475": {
@@ -3208,19 +3208,19 @@
     "360041222994": {
       "id": 360041222994,
       "slug": "360041222994-How-to-Use-the-CountUp-App",
-      "hash_val": "bff38d22d74263f08a63728cc6d2d115469a0bcfe4770221a6422d002b223e9e",
-      "updated_at": "2026-12-07T18:20:38+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041222994howtousethecoun-4x0jiztf376k",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041222994howtousethecoun-4x0jiztf376k",
+      "hash_val": "268c786ab667c704c8ba5bfbfbfca923903459b4c4309dd05ba2865a3de5c316",
+      "updated_at": "2026-12-08T22:50:40+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041222994howtousethecoun-ck0b035zfk1k",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041222994howtousethecoun-ck0b035zfk1k",
       "locale": "en-us"
     },
     "360041638433": {
       "id": 360041638433,
       "slug": "360041638433-How-to-Use-the-CountDown-App",
-      "hash_val": "d30fd4e0edb91c0b9ce61985c9b91b94bdab24cf0d2640fe1b0fe58bf562485c",
-      "updated_at": "2026-12-07T20:02:09+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041638433howtousethecoun-7lsw325ik6up",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041638433howtousethecoun-7lsw325ik6up",
+      "hash_val": "d7bc9777eb3d26e5f2b2651fe8cc7f51b8d94d14a19773694b460549a2ce2558",
+      "updated_at": "2026-12-08T23:17:25+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041638433howtousethecoun-xq18myaw3lm8",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041638433howtousethecoun-xq18myaw3lm8",
       "locale": "en-us"
     },
     "360041481553": {
@@ -3532,10 +3532,10 @@
     "56987330525587": {
       "id": 56987330525587,
       "slug": "56987330525587-Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector",
-      "hash_val": "559ba18c9d300f6b1f12bf5d0354bd1d64ff20bb86f73eef5ca9573b17949e5d",
-      "updated_at": "2026-11-25T17:02:43+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56987330525587connectchatgp-6h85hh6occvv",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56987330525587connectchatgp-6h85hh6occvv",
+      "hash_val": "13f0bcee407ef398434a4b290a047cd520673e8e5dc8ed9b06265e6b1c739f06",
+      "updated_at": "2026-12-08T20:02:36+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56987330525587connectchatgp-coe65tfbmfh0",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56987330525587connectchatgp-coe65tfbmfh0",
       "locale": "en-us"
     },
     "57645638683411": {
@@ -3568,10 +3568,10 @@
     "58092679349907": {
       "id": 58092679349907,
       "slug": "58092679349907-How-to-Use-the-25Live-App",
-      "hash_val": "c6e123e45d60ff9d1bdf1466254b90ed2b6192fad9e91b182fa6ee842363a6b2",
-      "updated_at": "2026-12-03T20:25:00+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58092679349907howtousethe25-b65cz3wgytzg",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58092679349907howtousethe25-b65cz3wgytzg",
+      "hash_val": "180b73ab47225bc0be4eb91861650c11920be96954fd6f650185e7757fb6fe12",
+      "updated_at": "2026-12-08T22:59:42+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58092679349907howtousethe25-6p1f9orroawe",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58092679349907howtousethe25-6p1f9orroawe",
       "locale": "en-us"
     },
     "57946980891027": {

@@ -3,7 +3,7 @@
 **Article ID:** 16364134190355
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/16364134190355-How-to-use-Streaming-App-with-OptiSigns
-**Last Updated:** 2026-12-04T22:32:54+00:00
+**Last Updated:** 2026-12-08T23:04:56+00:00
 ---
 
 Putting a Streaming video on your digital signs screens is easy with OptiSigns.

@@ -3,7 +3,7 @@
 **Article ID:** 6604468198291
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/6604468198291-How-to-Use-the-CAP-Alert-App
-**Last Updated:** 2026-12-07T19:12:10+00:00
+**Last Updated:** 2026-12-08T23:13:54+00:00
 ---
 
 Emergency alert systems such as Everbridge, Rave and Alertus can push CAP (Common Alerting Protocol) and IPAWS (Integrated Public Alert and Warning System) messages to digital signage. The CAP Alert app connects those systems to OptiSigns.

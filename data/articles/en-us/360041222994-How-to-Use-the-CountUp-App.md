@@ -3,7 +3,7 @@
 **Article ID:** 360041222994
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360041222994-How-to-Use-the-CountUp-App
-**Last Updated:** 2026-12-07T18:20:38+00:00
+**Last Updated:** 2026-12-08T22:50:40+00:00
 ---
 
 The CountUp app shows a timer that counts up from a date and time you pick. Show how long it's been since your grand opening, your last safety incident or a project kickoff, and let your screens keep the count running.

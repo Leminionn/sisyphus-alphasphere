@@ -3,7 +3,7 @@
 **Article ID:** 360041638433
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360041638433-How-to-Use-the-CountDown-App
-**Last Updated:** 2026-12-07T20:02:09+00:00
+**Last Updated:** 2026-12-08T23:17:25+00:00
 ---
 
 The CountDown app shows a timer that counts down to a date and time you pick, then shows your message when it reaches zero. Count down to a product launch, a holiday sale or the start of an event, and let your screens build the anticipation.

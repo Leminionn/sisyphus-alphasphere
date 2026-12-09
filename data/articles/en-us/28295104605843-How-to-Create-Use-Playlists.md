@@ -3,7 +3,7 @@
 **Article ID:** 28295104605843
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/28295104605843-How-to-Create-Use-Playlists
-**Last Updated:** 2026-12-04T22:31:36+00:00
+**Last Updated:** 2026-12-08T23:02:56+00:00
 ---
 
 A playlist plays your images, videos, apps, templates and feeds one after another, in the order you choose, on a continuous loop. Build it once in **Playlists**, then push it to as many screens as you like. Any change you make later reaches every screen playing it.
