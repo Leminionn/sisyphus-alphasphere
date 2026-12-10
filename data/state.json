@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-09T15:20:12.048482+00:00",
+  "last_sync": "2026-12-10T17:09:46.953420+00:00",
   "articles": {
     "53216900345875": {
       "id": 53216900345875,
@@ -184,10 +184,10 @@
     "40671590645651": {
       "id": 40671590645651,
       "slug": "40671590645651-How-to-Play-Licensed-Background-Music-on-Digital-Signs-with-OptiSound",
-      "hash_val": "7104d429558fa60c3d010cb456ff83d74f456af6217feaf7771287670dff5362",
-      "updated_at": "2026-11-25T17:22:36+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/40671590645651howtoplaylice-v83ztjwhm53o",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/40671590645651howtoplaylice-v83ztjwhm53o",
+      "hash_val": "a6f2801735dfea1c72dde3b0f22f7664aaf93318054cb37eea2a9bd6d9598c75",
+      "updated_at": "2026-12-09T16:45:02+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/40671590645651howtoplaylice-fm05s0sjz1p6",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/40671590645651howtoplaylice-fm05s0sjz1p6",
       "locale": "en-us"
     },
     "40212027797523": {
@@ -454,10 +454,10 @@
     "28421615261971": {
       "id": 28421615261971,
       "slug": "28421615261971-Roku-Troubleshooting-guide",
-      "hash_val": "b09ebdae79e3c5691840c8f16343870c22053d0c226d6f2e272966e4055d66e4",
-      "updated_at": "2026-11-25T17:32:44+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28421615261971rokutroublesh-z9i4sltfjp59",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28421615261971rokutroublesh-z9i4sltfjp59",
+      "hash_val": "6f858823cdefe063d84c9daeaf26ffebb526fe8a4bb9f72b2bed81e98dd10ddf",
+      "updated_at": "2026-12-10T16:36:12+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28421615261971rokutroublesh-ti23apwmvn4v",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28421615261971rokutroublesh-ti23apwmvn4v",
       "locale": "en-us"
     },
     "28295104605843": {
@@ -832,10 +832,10 @@
     "13097501958291": {
       "id": 13097501958291,
       "slug": "13097501958291-OptiSigns-IoT-Sensor-Add-on-Quick-Start",
-      "hash_val": "0b8c995cfa6c4df3a0dee6d16988c97bd85b85ed38bb4c7cba65f5437d7f39d6",
-      "updated_at": "2026-12-07T21:30:16+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/13097501958291optisignsiots-lsl5ib7xaaok",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/13097501958291optisignsiots-lsl5ib7xaaok",
+      "hash_val": "09dad3f7effe92395900632df0def10cc083800014db992153e2771fb995134f",
+      "updated_at": "2026-12-09T17:17:19+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/13097501958291optisignsiots-cko4qm2lve7i",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/13097501958291optisignsiots-cko4qm2lve7i",
       "locale": "en-us"
     },
     "12947300131731": {
@@ -1120,10 +1120,10 @@
     "1500012522362": {
       "id": 1500012522362,
       "slug": "1500012522362-How-to-Use-the-Web-Scripting-App",
-      "hash_val": "c2341bcb7c236e464358925faacff07abe78c2bf995baa9b929155c1eaf49234",
-      "updated_at": "2026-12-03T20:41:16+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500012522362howtousetheweb-wfvwtol7p7p1",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500012522362howtousetheweb-wfvwtol7p7p1",
+      "hash_val": "107d1072a77be22e69171886917ca642b337c3dfb3e8092a4b314f6d3aa677db",
+      "updated_at": "2026-12-09T16:45:04+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500012522362howtousetheweb-nwljle5sg43a",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500012522362howtousetheweb-nwljle5sg43a",
       "locale": "en-us"
     },
     "1500010436341": {
@@ -1480,10 +1480,10 @@
     "360042143333": {
       "id": 360042143333,
       "slug": "360042143333-Roku-Release-Notes-Limitation",
-      "hash_val": "3eb33dd0ffb147aec4e9818e759ff02d6730267edbd19ae7bb19035224c30206",
-      "updated_at": "2026-11-25T17:56:58+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360042143333rokureleasenote-n37p0olx15dz",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360042143333rokureleasenote-n37p0olx15dz",
+      "hash_val": "64d49a128579962b4874676f1cf9a17e9eef49826365b36c77181f033a789b45",
+      "updated_at": "2026-12-10T12:26:44+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360042143333rokureleasenote-phsdsc4jjjal",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360042143333rokureleasenote-phsdsc4jjjal",
       "locale": "en-us"
     },
     "360041587014": {
@@ -1714,10 +1714,10 @@
     "28026588373139": {
       "id": 28026588373139,
       "slug": "28026588373139-How-to-Fix-the-Scaling-Issue-on-OptiSigns-Android-Devices",
-      "hash_val": "838308cda253e5c28105cb8531b08fef23be86f05b7959d07bb8dd2fc05c56a3",
-      "updated_at": "2026-11-25T17:58:15+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28026588373139howtofixthesc-3yz532aqnvev",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28026588373139howtofixthesc-3yz532aqnvev",
+      "hash_val": "32a762b23b2617ad055cacf61bf13412f4e1c435017822220b2faf979e1bf3f5",
+      "updated_at": "2026-12-09T17:33:15+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28026588373139howtofixthesc-snve7963qhyx",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28026588373139howtofixthesc-snve7963qhyx",
       "locale": "en-us"
     },
     "25607930101907": {
@@ -1921,10 +1921,10 @@
     "360016388733": {
       "id": 360016388733,
       "slug": "360016388733-How-to-Use-the-Instagram-App",
-      "hash_val": "f2b28e0f8c1db86baf3fbf87b1268c043a7ff0f8dafee30352695d439dae6807",
-      "updated_at": "2026-11-25T18:00:22+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016388733howtousetheinst-r0b703v7o2wf",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016388733howtousetheinst-r0b703v7o2wf",
+      "hash_val": "c5d39b909fa4ef651100461db4fdfbc5632c21318ba378f1072765fba011ed84",
+      "updated_at": "2026-12-10T00:52:38+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016388733howtousetheinst-fwisgg6ulgv4",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016388733howtousetheinst-fwisgg6ulgv4",
       "locale": "en-us"
     },
     "44652521310099": {
@@ -2281,10 +2281,10 @@
     "360016174554": {
       "id": 360016174554,
       "slug": "360016174554-How-to-Set-Up-and-Manage-OptiSigns-on-Amazon-FireTV-and-Firesticks",
-      "hash_val": "9c65fa62212ade3f3e00df5e4788bf7cd460582c0289577201153cf9a5e0e5fe",
-      "updated_at": "2026-11-25T18:02:50+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016174554howtosetupandma-syfwtnp160z7",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016174554howtosetupandma-syfwtnp160z7",
+      "hash_val": "9a43439c6a1f0baa1868add5d6f3c2746634f25a386f667e76539f9c7008f48b",
+      "updated_at": "2026-12-09T17:39:58+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016174554howtosetupandma-tegktxoj4lqq",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016174554howtosetupandma-tegktxoj4lqq",
       "locale": "en-us"
     },
     "44650391786131": {
@@ -2371,10 +2371,10 @@
     "360016484473": {
       "id": 360016484473,
       "slug": "360016484473-Why-Does-My-Screen-Show-as-Offline-on-the-Web-Portal",
-      "hash_val": "4a3c7c4acf532957e37198b06feabd459860b554443b6d4104dc1e5a0a2e110c",
-      "updated_at": "2026-11-25T18:03:21+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016484473whydoesmyscreen-8ghkkkmriw09",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016484473whydoesmyscreen-8ghkkkmriw09",
+      "hash_val": "fabb451977d4fec37d1a57f7cf9e075dcf3da3c30f4ea22372ca2a3e57e22ebf",
+      "updated_at": "2026-12-10T16:56:50+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016484473whydoesmyscreen-u1mn9o30b7pd",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016484473whydoesmyscreen-u1mn9o30b7pd",
       "locale": "en-us"
     },
     "32129032857875": {
@@ -2443,10 +2443,10 @@
     "360016376793": {
       "id": 360016376793,
       "slug": "360016376793-What-happen-if-internet-connection-is-lost",
-      "hash_val": "eca24227530a1698de54aa50b3b94d14358d04860adc315d8e299e1d64163d97",
-      "updated_at": "2026-11-25T17:23:40+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016376793whathappenifint-bp2a1l7rczmn",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016376793whathappenifint-bp2a1l7rczmn",
+      "hash_val": "7198b1e6c0f0fa30b64df6c038909e4cc1834e588096497d3968859b1dc31ac5",
+      "updated_at": "2026-12-10T14:31:15+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016376793whathappenifint-2400r4vhm4u8",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016376793whathappenifint-2400r4vhm4u8",
       "locale": "en-us"
     },
     "360016252394": {
@@ -2596,10 +2596,10 @@
     "8098889840531": {
       "id": 8098889840531,
       "slug": "8098889840531-How-to-Use-RTSP-Streams-on-OptiSigns-Devices",
-      "hash_val": "75ff95a03e29e9e116c5f6550891de2fe47de1acf37d6912c5aa9515853c4179",
-      "updated_at": "2026-11-25T18:04:38+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/8098889840531howtousertspst-r4vdyo6rn8ja",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/8098889840531howtousertspst-r4vdyo6rn8ja",
+      "hash_val": "ed0086fe6ca429efaeeb386265b7d13ca3b804f3657e1f4414e4d1d1a11aa0dc",
+      "updated_at": "2026-12-09T17:44:19+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/8098889840531howtousertspst-a8ko6e8xfmuv",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/8098889840531howtousertspst-a8ko6e8xfmuv",
       "locale": "en-us"
     },
     "6757989639827": {
@@ -2856,11 +2856,11 @@
     },
     "1500002042241": {
       "id": 1500002042241,
-      "slug": "1500002042241-How-to-use-HDMI-other-video-input-sources-in-with-OptiSigns",
-      "hash_val": "6946605c49e474f69162c7f0adf7d69383d4444afe30c9fb4d5eefa708d0156f",
-      "updated_at": "2026-11-25T18:06:33+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500002042241howtousehdmiot-sz3h6yn03fdj",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500002042241howtousehdmiot-sz3h6yn03fdj",
+      "slug": "1500002042241-How-to-use-HDMI-Other-Video-Input-Sources-in-with-OptiSigns",
+      "hash_val": "c2c7a530950c8f61264d5b6861b1d80b7806652f3f3ca721d3ded63f533068f2",
+      "updated_at": "2026-12-09T17:31:29+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500002042241howtousehdmiot-ydox3x7r327e",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500002042241howtousehdmiot-ydox3x7r327e",
       "locale": "en-us"
     },
     "1500001985341": {
@@ -3568,10 +3568,10 @@
     "58092679349907": {
       "id": 58092679349907,
       "slug": "58092679349907-How-to-Use-the-25Live-App",
-      "hash_val": "180b73ab47225bc0be4eb91861650c11920be96954fd6f650185e7757fb6fe12",
-      "updated_at": "2026-12-08T22:59:42+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58092679349907howtousethe25-6p1f9orroawe",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58092679349907howtousethe25-6p1f9orroawe",
+      "hash_val": "3cc5ba026fdc8596459223a6253494a698d738179bb63dc0e5bf81e5fb455a7a",
+      "updated_at": "2026-12-09T18:21:27+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58092679349907howtousethe25-pwo4su2eetgq",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58092679349907howtousethe25-pwo4su2eetgq",
       "locale": "en-us"
     },
     "57946980891027": {
