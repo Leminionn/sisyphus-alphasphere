@@ -3,7 +3,7 @@
 **Article ID:** 27463953562899
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/27463953562899-Amazon-TV-FireStick-Troubleshooting-Guide
-**Last Updated:** 2026-12-04T20:39:45+00:00
+**Last Updated:** 2026-12-10T17:44:41+00:00
 ---
 
 If you are experiencing black screens, device not powering up, not connected to network, etc.

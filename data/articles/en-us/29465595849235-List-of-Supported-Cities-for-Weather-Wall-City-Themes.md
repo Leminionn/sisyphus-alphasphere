@@ -3,7 +3,7 @@
 **Article ID:** 29465595849235
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/29465595849235-List-of-Supported-Cities-for-Weather-Wall-City-Themes
-**Last Updated:** 2026-11-25T17:15:41+00:00
+**Last Updated:** 2026-12-11T17:03:14+00:00
 ---
 
 ### To enhance the user experience with the Weather Wall app, we have added the City Themes feature.

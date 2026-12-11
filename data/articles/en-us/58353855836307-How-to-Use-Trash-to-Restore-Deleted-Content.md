@@ -3,7 +3,7 @@
 **Article ID:** 58353855836307
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content
-**Last Updated:** 2026-12-07T23:06:29+00:00
+**Last Updated:** 2026-12-11T18:06:45+00:00
 ---
 
 Content you delete in OptiSigns goes to Trash first, so you can bring it back for 30 days if you change your mind.

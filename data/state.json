@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-10T17:09:46.953420+00:00",
+  "last_sync": "2026-12-11T18:34:12.397440+00:00",
   "articles": {
     "53216900345875": {
       "id": 53216900345875,
@@ -391,10 +391,10 @@
     "29465595849235": {
       "id": 29465595849235,
       "slug": "29465595849235-List-of-Supported-Cities-for-Weather-Wall-City-Themes",
-      "hash_val": "7aef21a3f62719ed38229e72ac7448772194c1f67b0cb669b754463e4829264b",
-      "updated_at": "2026-11-25T17:15:41+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/29465595849235listofsupport-sbi375i9qrlf",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/29465595849235listofsupport-sbi375i9qrlf",
+      "hash_val": "7c6841bc37d107eea312b65d78e054b091fc98d88ff6b74b2fdac11aca34af24",
+      "updated_at": "2026-12-11T17:03:14+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/29465595849235listofsupport-v7k44idy37lt",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/29465595849235listofsupport-v7k44idy37lt",
       "locale": "en-us"
     },
     "29238381023123": {
@@ -499,10 +499,10 @@
     "27463953562899": {
       "id": 27463953562899,
       "slug": "27463953562899-Amazon-TV-FireStick-Troubleshooting-Guide",
-      "hash_val": "a2d30d74b70791226575b021e115e73e19734f40ea2f46c3bb83e8a5323227a7",
-      "updated_at": "2026-12-04T20:39:45+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/27463953562899amazontvfires-lyesae1hv7n8",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/27463953562899amazontvfires-lyesae1hv7n8",
+      "hash_val": "35a257f3a51f4cf8da5dd4af0075016876ccfce34822c2fa1fb5bbcf0194da76",
+      "updated_at": "2026-12-10T17:44:41+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/27463953562899amazontvfires-fyz3v6597ken",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/27463953562899amazontvfires-fyz3v6597ken",
       "locale": "en-us"
     },
     "27458261258387": {
@@ -1210,10 +1210,10 @@
     "1500002383502": {
       "id": 1500002383502,
       "slug": "1500002383502-How-to-install-OptiSigns-as-Screensaver-on-Roku",
-      "hash_val": "71a7e19590cdf8470f97d30fa9bd7ac111a53e7aade728bcbff5b9e97f55d682",
-      "updated_at": "2026-11-25T17:55:24+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500002383502howtoinstallop-xty3xsddyxp6",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500002383502howtoinstallop-xty3xsddyxp6",
+      "hash_val": "969a4a7eb7f05507162b544f9123a62ff73293690e9eb334febe124741937f27",
+      "updated_at": "2026-12-10T17:19:36+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500002383502howtoinstallop-0jz19gp5qsru",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500002383502howtoinstallop-0jz19gp5qsru",
       "locale": "en-us"
     },
     "1500001561861": {
@@ -1398,11 +1398,11 @@
     },
     "360048914673": {
       "id": 360048914673,
-      "slug": "360048914673-Edit-Screen-What-does-each-option-do",
-      "hash_val": "768592b5889b9b4960632835b7e7623d746c82a47aaa744581157626eef7a4fa",
-      "updated_at": "2026-12-04T20:39:58+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360048914673editscreenwhatd-2o0ucbdhqelr",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360048914673editscreenwhatd-2o0ucbdhqelr",
+      "slug": "360048914673-Edit-Screen-What-Does-Each-Option-Do",
+      "hash_val": "b1fb6f8a06ef9ce72bc441eb0b2655ac9796e54ba6c93172935764d0e778d72c",
+      "updated_at": "2026-12-10T21:10:18+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360048914673editscreenwhatd-soew3yx8ew9d",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360048914673editscreenwhatd-soew3yx8ew9d",
       "locale": "en-us"
     },
     "360047275934": {
@@ -1543,10 +1543,10 @@
     "360037391854": {
       "id": 360037391854,
       "slug": "360037391854-How-to-Display-Content-From-Websites-That-Require-a-Login",
-      "hash_val": "dfc7339af996fbc532a5c28e70e1a135efe8636852908b405a8e79058e7807f8",
-      "updated_at": "2026-12-04T20:39:56+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360037391854howtodisplaycon-01xt78qgcku1",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360037391854howtodisplaycon-01xt78qgcku1",
+      "hash_val": "b4758f7063ba9bc94beb7b7f3e4c4da5ce93e7bceef6695d722fea7d7441418d",
+      "updated_at": "2026-12-10T17:55:16+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360037391854howtodisplaycon-5663vs3sbg6m",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360037391854howtodisplaycon-5663vs3sbg6m",
       "locale": "en-us"
     },
     "360035538093": {
@@ -1606,10 +1606,10 @@
     "360026559573": {
       "id": 360026559573,
       "slug": "360026559573-How-to-Create-and-Use-the-Split-Screen-App",
-      "hash_val": "9e8bd30107345bfd3a2e50843bc758028c8762c1c50f7b51e13324ce808b5740",
-      "updated_at": "2026-12-04T20:39:54+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360026559573howtocreateandu-ei5hyglvk362",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360026559573howtocreateandu-ei5hyglvk362",
+      "hash_val": "d8800523b133c7a03255d9f87664f406353c4abc17b76ff1b85f39885f4314ef",
+      "updated_at": "2026-12-10T22:25:30+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360026559573howtocreateandu-wcmu6xbe8yjd",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360026559573howtocreateandu-wcmu6xbe8yjd",
       "locale": "en-us"
     },
     "360025661053": {
@@ -3532,10 +3532,10 @@
     "56987330525587": {
       "id": 56987330525587,
       "slug": "56987330525587-Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector",
-      "hash_val": "13f0bcee407ef398434a4b290a047cd520673e8e5dc8ed9b06265e6b1c739f06",
-      "updated_at": "2026-12-08T20:02:36+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56987330525587connectchatgp-coe65tfbmfh0",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56987330525587connectchatgp-coe65tfbmfh0",
+      "hash_val": "ee15d4644acbc0d00989e5b1f7dd8d403214e69df6f88da799e33e51cbda620d",
+      "updated_at": "2026-12-11T17:41:37+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56987330525587connectchatgp-ohe7118zfam5",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56987330525587connectchatgp-ohe7118zfam5",
       "locale": "en-us"
     },
     "57645638683411": {
@@ -3586,10 +3586,10 @@
     "58353855836307": {
       "id": 58353855836307,
       "slug": "58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content",
-      "hash_val": "f5465b37917f898edc4c479c2f65cb0597e6416c7cdfb7e91b31c675275344b6",
-      "updated_at": "2026-12-07T23:06:29+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58353855836307howtousetrash-q2fvs6c5iljs",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58353855836307howtousetrash-q2fvs6c5iljs",
+      "hash_val": "9254e517d8ec5fc951305cec856bd2e1bd2adf1910400437485d92e733ecd487",
+      "updated_at": "2026-12-11T18:06:45+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58353855836307howtousetrash-kg9ek3uqbtgi",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58353855836307howtousetrash-kg9ek3uqbtgi",
       "locale": "en-us"
     }
   }
