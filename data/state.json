@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-13T16:31:00.145270+00:00",
+  "last_sync": "2026-12-14T17:53:45.212360+00:00",
   "articles": {
     "53216900345875": {
       "id": 53216900345875,
@@ -2389,10 +2389,10 @@
     "11784310183571": {
       "id": 11784310183571,
       "slug": "11784310183571-How-to-Use-the-Waitwhile-App",
-      "hash_val": "e0d32cad5ad38b4a30a5a23458fcb3312d407015b3362ba22cee6b9c890ee341",
-      "updated_at": "2026-12-11T19:12:40+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/11784310183571howtousethewa-qg2qlxdaemiy",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/11784310183571howtousethewa-qg2qlxdaemiy",
+      "hash_val": "1fbc1c64b480616c3ce7fe29623afed25e863fac787d87588758d6ec32b3a8b4",
+      "updated_at": "2026-12-14T15:43:25+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/11784310183571howtousethewa-18ck2s2ry0lm",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/11784310183571howtousethewa-18ck2s2ry0lm",
       "locale": "en-us"
     },
     "5090125683219": {
