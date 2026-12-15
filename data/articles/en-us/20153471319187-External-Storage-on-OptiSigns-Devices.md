@@ -3,7 +3,7 @@
 **Article ID:** 20153471319187
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/20153471319187-External-Storage-on-OptiSigns-Devices
-**Last Updated:** 2026-11-25T17:34:09+00:00
+**Last Updated:** 2026-12-15T20:48:59+00:00
 ---
 
 |  |

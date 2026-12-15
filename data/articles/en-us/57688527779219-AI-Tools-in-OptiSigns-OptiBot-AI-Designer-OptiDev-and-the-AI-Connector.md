@@ -3,7 +3,7 @@
 **Article ID:** 57688527779219
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/57688527779219-AI-Tools-in-OptiSigns-OptiBot-AI-Designer-OptiDev-and-the-AI-Connector
-**Last Updated:** 2026-11-25T17:12:40+00:00
+**Last Updated:** 2026-12-15T17:46:47+00:00
 ---
 
 OptiSigns has four AI tools. Each one does a different job: getting help, designing content, building apps, or managing your screens from the AI assistant you already use. You choose which ones to use, and you can turn them off.

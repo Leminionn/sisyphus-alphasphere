@@ -3,7 +3,7 @@
 **Article ID:** 54095075680275
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing
-**Last Updated:** 2026-12-07T21:27:07+00:00
+**Last Updated:** 2026-12-15T17:56:15+00:00
 ---
 
 The OptiDev add-on lets you build custom, AI-powered apps and put them straight on your screens. This includes, but is not limited to, dashboards, directories, menus and kiosks.

@@ -3,7 +3,7 @@
 **Article ID:** 42313875427859
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/42313875427859-Brand-Kit-and-Enforcing-Brand-Guidelines
-**Last Updated:** 2026-11-25T18:02:57+00:00
+**Last Updated:** 2026-12-15T17:20:34+00:00
 ---
 
 OptiSigns’ Designer tool comes with a fully-functional Brand Kit, capable of enforcing corporate brand guidelines across multiple users.

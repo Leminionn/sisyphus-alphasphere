@@ -3,7 +3,7 @@
 **Article ID:** 13097501958291
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/13097501958291-OptiSigns-IoT-Sensor-Add-on-Quick-Start
-**Last Updated:** 2026-12-09T17:17:19+00:00
+**Last Updated:** 2026-12-15T17:20:40+00:00
 ---
 
 The OptiSigns IoT Sensor Add-on connects sensors that talk over a serial connection to your screens, so the content can react to what happens around them. With it, you can:

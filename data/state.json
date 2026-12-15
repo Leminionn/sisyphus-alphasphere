@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-14T17:53:45.212360+00:00",
+  "last_sync": "2026-12-15T22:00:10.622693+00:00",
   "articles": {
     "53216900345875": {
       "id": 53216900345875,
@@ -184,10 +184,10 @@
     "40671590645651": {
       "id": 40671590645651,
       "slug": "40671590645651-How-to-Play-Licensed-Background-Music-on-Digital-Signs-with-OptiSound",
-      "hash_val": "a6f2801735dfea1c72dde3b0f22f7664aaf93318054cb37eea2a9bd6d9598c75",
-      "updated_at": "2026-12-09T16:45:02+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/40671590645651howtoplaylice-fm05s0sjz1p6",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/40671590645651howtoplaylice-fm05s0sjz1p6",
+      "hash_val": "94136fac9c820e25cbb3da452113b39227b72e0fac2d118c90f3844663300a8b",
+      "updated_at": "2026-12-15T16:13:56+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/40671590645651howtoplaylice-64yq039svk27",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/40671590645651howtoplaylice-64yq039svk27",
       "locale": "en-us"
     },
     "40212027797523": {
@@ -454,19 +454,19 @@
     "28421615261971": {
       "id": 28421615261971,
       "slug": "28421615261971-Roku-Troubleshooting-guide",
-      "hash_val": "6f858823cdefe063d84c9daeaf26ffebb526fe8a4bb9f72b2bed81e98dd10ddf",
-      "updated_at": "2026-12-10T16:36:12+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28421615261971rokutroublesh-ti23apwmvn4v",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28421615261971rokutroublesh-ti23apwmvn4v",
+      "hash_val": "3c62caa9ba024c51ae31e81f05139003d478aebd0a13b5656dd77d513a4b0163",
+      "updated_at": "2026-12-14T18:23:22+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28421615261971rokutroublesh-zfixod9h1vmu",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28421615261971rokutroublesh-zfixod9h1vmu",
       "locale": "en-us"
     },
     "28295104605843": {
       "id": 28295104605843,
       "slug": "28295104605843-How-to-Create-Use-Playlists",
-      "hash_val": "27394d6b8838f62679e4636d42cff955746dd8eae64529a7bc7fd3fad0d6e80b",
-      "updated_at": "2026-12-08T23:02:56+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28295104605843howtocreateus-6igoueawwqfk",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28295104605843howtocreateus-6igoueawwqfk",
+      "hash_val": "50d002006b4460f9e0e0784f6d161972b37dc723f9a226070f51451cb8ad53f5",
+      "updated_at": "2026-12-15T17:49:16+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28295104605843howtocreateus-jfhyktbdyrc9",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28295104605843howtocreateus-jfhyktbdyrc9",
       "locale": "en-us"
     },
     "28140190892307": {
@@ -481,10 +481,10 @@
     "28115946505107": {
       "id": 28115946505107,
       "slug": "28115946505107-How-to-Change-Engage-Kiosk-Style-Preferences",
-      "hash_val": "0717b202fd042436f03bc2495091d473fd62b04d243033bf22d4077cc319e879",
-      "updated_at": "2026-11-25T17:21:35+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28115946505107howtochangeen-7up959gnxy9q",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28115946505107howtochangeen-7up959gnxy9q",
+      "hash_val": "e18a9896efd33a798a4c05adf9733b06b893446a4954b329456cedfbdc535de5",
+      "updated_at": "2026-12-15T17:46:25+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28115946505107howtochangeen-pedtadw3aij0",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28115946505107howtochangeen-pedtadw3aij0",
       "locale": "en-us"
     },
     "27690296225555": {
@@ -544,10 +544,10 @@
     "25127398699667": {
       "id": 25127398699667,
       "slug": "25127398699667-How-to-add-a-QR-Code-in-designs-using-OptiSigns-Designer",
-      "hash_val": "70817019e8e53f761efb69c2fdb4e869a3c90afbec7911ab6f5b335252cc07cb",
-      "updated_at": "2026-11-25T17:33:19+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/25127398699667howtoaddaqrco-sih40snxou2d",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/25127398699667howtoaddaqrco-sih40snxou2d",
+      "hash_val": "0a20d0370d51b0ff171615cd13e3e6f2607d60aa591f5734dad0c4c3e7f088bf",
+      "updated_at": "2026-12-15T17:57:59+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/25127398699667howtoaddaqrco-d962cyuqc9ag",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/25127398699667howtoaddaqrco-d962cyuqc9ag",
       "locale": "en-us"
     },
     "24338756617747": {
@@ -607,10 +607,10 @@
     "22875592994195": {
       "id": 22875592994195,
       "slug": "22875592994195-How-to-Integrate-API-and-Publish-API-Data-via-OptiSync",
-      "hash_val": "7378e64ae3c77575fc52163ca8c187b75a4311424f4854f26d213ec6f075d1f3",
-      "updated_at": "2026-12-04T20:39:37+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/22875592994195howtointegrat-jbyto2x2cce5",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/22875592994195howtointegrat-jbyto2x2cce5",
+      "hash_val": "5b9b1562129a9f1d89190a325cdebebadfe1a9dc141c013f2f752818e3261e44",
+      "updated_at": "2026-12-15T15:54:47+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/22875592994195howtointegrat-kj6ea92as8qr",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/22875592994195howtointegrat-kj6ea92as8qr",
       "locale": "en-us"
     },
     "22474034993043": {
@@ -652,10 +652,10 @@
     "20428606424723": {
       "id": 20428606424723,
       "slug": "20428606424723-How-to-Use-Coordinate-Based-Positioning-and-Sizing-of-Elements-in-OptiSigns-Designer",
-      "hash_val": "6ef1fda1be3d50418f5576cf16ba81ae18cb95bf9c79419ac56ed8ccff7484b0",
-      "updated_at": "2026-11-25T16:55:27+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/20428606424723howtousecoord-50kobjxgr0gr",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/20428606424723howtousecoord-50kobjxgr0gr",
+      "hash_val": "a62a2d88169c0c6a7261db1dcf6223d022a6277ed505840a41ce57a2dea74940",
+      "updated_at": "2026-12-15T17:20:08+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/20428606424723howtousecoord-kkgkrimzcjdi",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/20428606424723howtousecoord-kkgkrimzcjdi",
       "locale": "en-us"
     },
     "20425113117459": {
@@ -670,10 +670,10 @@
     "20153471319187": {
       "id": 20153471319187,
       "slug": "20153471319187-External-Storage-on-OptiSigns-Devices",
-      "hash_val": "efce32fb5cd72bdb5e6399baef54a04c88c53978b3669241718ae9eb1a4e3fca",
-      "updated_at": "2026-11-25T17:34:09+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/20153471319187externalstora-lbuhw11j2b0d",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/20153471319187externalstora-lbuhw11j2b0d",
+      "hash_val": "7ae1cfaec7bbc86511b423fcf2396384e1e0e726e40bd7d9ede62800bfb921a2",
+      "updated_at": "2026-12-15T20:48:59+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/20153471319187externalstora-2bqbth73wckr",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/20153471319187externalstora-2bqbth73wckr",
       "locale": "en-us"
     },
     "20062273670163": {
@@ -832,10 +832,10 @@
     "13097501958291": {
       "id": 13097501958291,
       "slug": "13097501958291-OptiSigns-IoT-Sensor-Add-on-Quick-Start",
-      "hash_val": "09dad3f7effe92395900632df0def10cc083800014db992153e2771fb995134f",
-      "updated_at": "2026-12-09T17:17:19+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/13097501958291optisignsiots-cko4qm2lve7i",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/13097501958291optisignsiots-cko4qm2lve7i",
+      "hash_val": "2ce054195f64a014f9a9e9c227c69c269b17a8acc404810446028fe5ba44ed32",
+      "updated_at": "2026-12-15T17:20:40+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/13097501958291optisignsiots-cak2664wy8bc",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/13097501958291optisignsiots-cak2664wy8bc",
       "locale": "en-us"
     },
     "12947300131731": {
@@ -1147,10 +1147,10 @@
     "1500009382101": {
       "id": 1500009382101,
       "slug": "1500009382101-Install-Update-OptiSigns-player-on-RPi-via-script",
-      "hash_val": "4f7c5725e9a4a17e879196d961f75197d7e3ed508ccdb4813e9ab6f46e80da69",
-      "updated_at": "2026-09-10T09:45:57+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500009382101installupdateo-w27657aefdim",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500009382101installupdateo-w27657aefdim",
+      "hash_val": "97059795b74069d3cd03828494ed68ccbc735e738de04f2e8f6e9a28a71e6638",
+      "updated_at": "2026-12-15T17:51:47+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500009382101installupdateo-abqek8upl5fb",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500009382101installupdateo-abqek8upl5fb",
       "locale": "en-us"
     },
     "1500008008981": {
@@ -1291,10 +1291,10 @@
     "360058259834": {
       "id": 360058259834,
       "slug": "360058259834-Audience-Intelligence-AI-Camera-FAQs",
-      "hash_val": "5e4149a8e48f07bd77315878acb97fb42391192c2ea1959a9808db67d72711c4",
-      "updated_at": "2026-11-25T17:55:54+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360058259834audienceintelli-umlo7vyn46t8",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360058259834audienceintelli-umlo7vyn46t8",
+      "hash_val": "173a3767f5eeb4a023644976128b91360b3919105597f48ed7b323c44ea21b72",
+      "updated_at": "2026-12-15T17:47:09+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360058259834audienceintelli-5egiqd0ihhqy",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360058259834audienceintelli-5egiqd0ihhqy",
       "locale": "en-us"
     },
     "360058936513": {
@@ -1408,10 +1408,10 @@
     "360047275934": {
       "id": 360047275934,
       "slug": "360047275934-Whitelist-OptiSigns-IP-Addresses-Ports",
-      "hash_val": "6a379848eac2ef3ef96942f90edb1999a3562a54a8751ec4592cdd445866e618",
-      "updated_at": "2026-12-03T18:04:36+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360047275934whitelistoptisi-4d6cuwk44lky",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360047275934whitelistoptisi-4d6cuwk44lky",
+      "hash_val": "0724802914b04429fd4ba4fe18cdf4a01ff84a03c28ca8ec2c3b5a75f28df6d0",
+      "updated_at": "2026-12-15T15:58:53+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360047275934whitelistoptisi-remmsw6nqd1q",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360047275934whitelistoptisi-remmsw6nqd1q",
       "locale": "en-us"
     },
     "360047232054": {
@@ -1435,10 +1435,10 @@
     "360044614514": {
       "id": 360044614514,
       "slug": "360044614514-There-s-no-sounds-output-for-my-Raspberry-Pi",
-      "hash_val": "af6e13f37959e006c69a063564f2b2a962c4783f66dae9b35968078f4d950477",
-      "updated_at": "2026-09-10T09:42:21+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360044614514theresnosoundso-cynoqunv1daq",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360044614514theresnosoundso-cynoqunv1daq",
+      "hash_val": "cb8bff910f4804276ee6c6ca343f50f84e80ef596cd545d6800bc5c33ba44c32",
+      "updated_at": "2026-12-15T17:52:07+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360044614514theresnosoundso-5g5c8c1iyoha",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360044614514theresnosoundso-5g5c8c1iyoha",
       "locale": "en-us"
     },
     "360044600474": {
@@ -1921,10 +1921,10 @@
     "360016388733": {
       "id": 360016388733,
       "slug": "360016388733-How-to-Use-the-Instagram-App",
-      "hash_val": "c5d39b909fa4ef651100461db4fdfbc5632c21318ba378f1072765fba011ed84",
-      "updated_at": "2026-12-10T00:52:38+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016388733howtousetheinst-fwisgg6ulgv4",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016388733howtousetheinst-fwisgg6ulgv4",
+      "hash_val": "6ca10e903cb85b257a3a8c6a8d4a79633f347255763cc5b0f08064eb99019006",
+      "updated_at": "2026-12-15T18:58:45+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016388733howtousetheinst-m7xo0mst857f",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016388733howtousetheinst-m7xo0mst857f",
       "locale": "en-us"
     },
     "44652521310099": {
@@ -2299,10 +2299,10 @@
     "42313875427859": {
       "id": 42313875427859,
       "slug": "42313875427859-Brand-Kit-and-Enforcing-Brand-Guidelines",
-      "hash_val": "9d1ed270f1d847e4b88bd61a79031a71171acb46784203adca4d8173a6bada5c",
-      "updated_at": "2026-11-25T18:02:57+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/42313875427859brandkitanden-ld9do25ab8u2",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/42313875427859brandkitanden-ld9do25ab8u2",
+      "hash_val": "93ef2e21ddb5612d9c6ef2e034b3185701d858138b76c07f5d76f6ced1b25899",
+      "updated_at": "2026-12-15T17:20:34+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/42313875427859brandkitanden-wiqipdeg0xbb",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/42313875427859brandkitanden-wiqipdeg0xbb",
       "locale": "en-us"
     },
     "21449362442003": {
@@ -2506,10 +2506,10 @@
     "10259143299219": {
       "id": 10259143299219,
       "slug": "10259143299219-How-to-Use-the-Website-Screenshot-app",
-      "hash_val": "263d77aa1e9d3209c522ac224682dadfd9c569e9243bb3205b31f024b89652b8",
-      "updated_at": "2026-11-25T18:04:09+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/10259143299219howtousethewe-tuiuw68l4ogo",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/10259143299219howtousethewe-tuiuw68l4ogo",
+      "hash_val": "07ec0ed62c82c29f31e68d4efa634634b3ecf5459375c836bdd86df31f9b0ed3",
+      "updated_at": "2026-12-15T20:43:24+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/10259143299219howtousethewe-0yxutklthe7k",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/10259143299219howtousethewe-0yxutklthe7k",
       "locale": "en-us"
     },
     "4414496579475": {
@@ -2614,10 +2614,10 @@
     "6604468198291": {
       "id": 6604468198291,
       "slug": "6604468198291-How-to-Use-the-CAP-Alert-App",
-      "hash_val": "a224f402692ffcd4c83464f5a5342aa6fdaab27acf2e42d6990af8a996dd2f6c",
-      "updated_at": "2026-12-08T23:13:54+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/6604468198291howtousethecap-dgete8vw1gd7",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/6604468198291howtousethecap-dgete8vw1gd7",
+      "hash_val": "635051c5d63d917670c8d6f66a17cf06c9109d5d57fe0a1f904da2b1b82c6218",
+      "updated_at": "2026-12-15T17:41:34+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/6604468198291howtousethecap-932nhqmk3j57",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/6604468198291howtousethecap-932nhqmk3j57",
       "locale": "en-us"
     },
     "6091289267475": {
@@ -2920,10 +2920,10 @@
     "360056356414": {
       "id": 360056356414,
       "slug": "360056356414-How-to-use-Scrolling-Website-App",
-      "hash_val": "0cae37bf3ddaba05f2b2aa6797c1a6235a96222fc5cbe86c68155be4db66bb2d",
-      "updated_at": "2026-11-25T17:16:02+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360056356414howtousescrolli-fm6pz6aqenp1",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360056356414howtousescrolli-fm6pz6aqenp1",
+      "hash_val": "6ca5772de013100887bc4cfc2a3ba2f47b842fe6cf664d2fc176ea1a853bca29",
+      "updated_at": "2026-12-15T21:03:10+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360056356414howtousescrolli-9n4m4wii8vp1",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360056356414howtousescrolli-9n4m4wii8vp1",
       "locale": "en-us"
     },
     "360055900513": {
@@ -3064,19 +3064,19 @@
     "360049156234": {
       "id": 360049156234,
       "slug": "360049156234-How-to-Use-the-Currency-Exchange-App",
-      "hash_val": "096f4c4c6b03caae99aaaaa7b2fece1a6b63c14a952e6d430b0b0ecf296632a6",
-      "updated_at": "2026-11-25T18:07:58+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049156234howtousethecurr-ek708iam9sar",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049156234howtousethecurr-ek708iam9sar",
+      "hash_val": "931f77ac9495a5b0196b264339329b400c4db71500a2f8f9e4c71c30dc18242f",
+      "updated_at": "2026-12-15T21:19:09+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049156234howtousethecurr-gvar5njiq67s",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049156234howtousethecurr-gvar5njiq67s",
       "locale": "en-us"
     },
     "360049919933": {
       "id": 360049919933,
       "slug": "360049919933-How-to-Use-the-Crypto-Index-Crypto-Exchange-App",
-      "hash_val": "a15bba1b05900b9f31271073f9a5feb1fb5ab60b155814c8962e70ac38c3f0ff",
-      "updated_at": "2026-11-25T18:08:02+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049919933howtousethecryp-ly0i2g8ajin7",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049919933howtousethecryp-ly0i2g8ajin7",
+      "hash_val": "4d14875c931326b8d41634b36d99cd6e04ba0cf8c321137c1e4bdbcd940eb5ea",
+      "updated_at": "2026-12-15T21:26:22+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049919933howtousethecryp-kjnxotrowhea",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049919933howtousethecryp-kjnxotrowhea",
       "locale": "en-us"
     },
     "360049155994": {
@@ -3208,19 +3208,19 @@
     "360041222994": {
       "id": 360041222994,
       "slug": "360041222994-How-to-Use-the-CountUp-App",
-      "hash_val": "268c786ab667c704c8ba5bfbfbfca923903459b4c4309dd05ba2865a3de5c316",
-      "updated_at": "2026-12-08T22:50:40+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041222994howtousethecoun-ck0b035zfk1k",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041222994howtousethecoun-ck0b035zfk1k",
+      "hash_val": "edd5a461ca9dcd87ee3ca9a424468973a0492ff63e106981022cc95e66bde55e",
+      "updated_at": "2026-12-15T17:44:20+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041222994howtousethecoun-q58h5hvxwipk",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041222994howtousethecoun-q58h5hvxwipk",
       "locale": "en-us"
     },
     "360041638433": {
       "id": 360041638433,
       "slug": "360041638433-How-to-Use-the-CountDown-App",
-      "hash_val": "d7bc9777eb3d26e5f2b2651fe8cc7f51b8d94d14a19773694b460549a2ce2558",
-      "updated_at": "2026-12-08T23:17:25+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041638433howtousethecoun-xq18myaw3lm8",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041638433howtousethecoun-xq18myaw3lm8",
+      "hash_val": "3dfa868fcf48cc566e423842f453b7a3eb92511d471ae2a4e40b0273ec42875b",
+      "updated_at": "2026-12-15T17:44:30+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041638433howtousethecoun-d4jx1jpxz4vo",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360041638433howtousethecoun-d4jx1jpxz4vo",
       "locale": "en-us"
     },
     "360041481553": {
@@ -3298,10 +3298,10 @@
     "360037965133": {
       "id": 360037965133,
       "slug": "360037965133-How-to-Use-RSS-feeds-with-OptiSigns",
-      "hash_val": "91604824f8905f35ec0bdd12f3036b2bcc73b3e97f0b02b8bc3271218bd8fa1a",
-      "updated_at": "2026-11-25T18:09:34+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360037965133howtouserssfeed-61psqpdkpmla",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360037965133howtouserssfeed-61psqpdkpmla",
+      "hash_val": "c9cdbedf6e64d49eb57f5a1a682646459227bb489762385c43399f79fded9212",
+      "updated_at": "2026-12-15T15:54:46+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360037965133howtouserssfeed-3wrkzbziq3bt",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360037965133howtouserssfeed-3wrkzbziq3bt",
       "locale": "en-us"
     },
     "360035815114": {
@@ -3406,10 +3406,10 @@
     "54095075680275": {
       "id": 54095075680275,
       "slug": "54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing",
-      "hash_val": "b269cf13c02899d8079103d4840f786a45e8584e7cf0ddabe342c365c53f4934",
-      "updated_at": "2026-12-07T21:27:07+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/54095075680275optidevaddonf-avn2cl6fpzoh",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/54095075680275optidevaddonf-avn2cl6fpzoh",
+      "hash_val": "dd4c9b008571c3f26d15b04ba8883db20c610b7b21653246e34d22ef6b4a55ba",
+      "updated_at": "2026-12-15T17:56:15+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/54095075680275optidevaddonf-dcx54x9q1sfs",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/54095075680275optidevaddonf-dcx54x9q1sfs",
       "locale": "en-us"
     },
     "55450681344915": {
@@ -3532,10 +3532,10 @@
     "56987330525587": {
       "id": 56987330525587,
       "slug": "56987330525587-Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector",
-      "hash_val": "ee15d4644acbc0d00989e5b1f7dd8d403214e69df6f88da799e33e51cbda620d",
-      "updated_at": "2026-12-11T17:41:37+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56987330525587connectchatgp-ohe7118zfam5",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56987330525587connectchatgp-ohe7118zfam5",
+      "hash_val": "3215dcdf9c264f5a909c3a3d39f0852db13dcbd09594fcc590e56f7b03b01278",
+      "updated_at": "2026-12-15T17:56:17+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56987330525587connectchatgp-8b5ov5922yu0",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56987330525587connectchatgp-8b5ov5922yu0",
       "locale": "en-us"
     },
     "57645638683411": {
@@ -3550,10 +3550,10 @@
     "57688527779219": {
       "id": 57688527779219,
       "slug": "57688527779219-AI-Tools-in-OptiSigns-OptiBot-AI-Designer-OptiDev-and-the-AI-Connector",
-      "hash_val": "f6657d050236e75af92cc7e9c01e3de1312a2d6c4d46ee9cda6e2ac3d7ae022a",
-      "updated_at": "2026-11-25T17:12:40+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/57688527779219aitoolsinopti-mfllfaez9cih",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/57688527779219aitoolsinopti-mfllfaez9cih",
+      "hash_val": "c9d2b60aeee651d0cafa682ae38019176efb1c71dfb6b605a2be0c6483ba8b1d",
+      "updated_at": "2026-12-15T17:46:47+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/57688527779219aitoolsinopti-cbq250rnozf0",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/57688527779219aitoolsinopti-cbq250rnozf0",
       "locale": "en-us"
     },
     "57730354923923": {

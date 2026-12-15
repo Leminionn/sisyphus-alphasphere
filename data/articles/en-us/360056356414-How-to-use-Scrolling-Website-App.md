@@ -3,7 +3,7 @@
 **Article ID:** 360056356414
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360056356414-How-to-use-Scrolling-Website-App
-**Last Updated:** 2026-11-25T17:16:02+00:00
+**Last Updated:** 2026-12-15T21:03:10+00:00
 ---
 
 Sometimes you have requirement to show a certain website and have it scroll or zoom in a certain way.  

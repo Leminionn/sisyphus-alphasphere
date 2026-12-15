@@ -3,7 +3,7 @@
 **Article ID:** 28115946505107
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/28115946505107-How-to-Change-Engage-Kiosk-Style-Preferences
-**Last Updated:** 2026-11-25T17:21:35+00:00
+**Last Updated:** 2026-12-15T17:46:25+00:00
 ---
 
 When you change your Engage/Kiosk Styles Preferences, it will adjust the default options set for your Kiosk Lite and Kiosk Designer Pro.
