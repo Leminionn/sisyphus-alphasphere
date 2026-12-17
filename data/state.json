@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-16T13:41:07.669192+00:00",
+  "last_sync": "2026-12-17T08:45:50.759022+00:00",
   "articles": {
     "53216900345875": {
       "id": 53216900345875,
@@ -2389,10 +2389,10 @@
     "11784310183571": {
       "id": 11784310183571,
       "slug": "11784310183571-How-to-Use-the-Waitwhile-App",
-      "hash_val": "1fbc1c64b480616c3ce7fe29623afed25e863fac787d87588758d6ec32b3a8b4",
-      "updated_at": "2026-12-14T15:43:25+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/11784310183571howtousethewa-18ck2s2ry0lm",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/11784310183571howtousethewa-18ck2s2ry0lm",
+      "hash_val": "529851360ea7e34dcf85ff123074d5c6d5b54eabfa1b36e21e7ef1068c340ef8",
+      "updated_at": "2026-12-16T16:51:43+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/11784310183571howtousethewa-234evr3grbxd",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/11784310183571howtousethewa-234evr3grbxd",
       "locale": "en-us"
     },
     "5090125683219": {
@@ -2506,10 +2506,10 @@
     "10259143299219": {
       "id": 10259143299219,
       "slug": "10259143299219-How-to-Use-the-Website-Screenshot-app",
-      "hash_val": "07ec0ed62c82c29f31e68d4efa634634b3ecf5459375c836bdd86df31f9b0ed3",
-      "updated_at": "2026-12-15T20:43:24+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/10259143299219howtousethewe-0yxutklthe7k",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/10259143299219howtousethewe-0yxutklthe7k",
+      "hash_val": "36781998cbaa05563b9856f88c1352342a15326f000d1a5708e9351f18428bc4",
+      "updated_at": "2026-12-16T16:44:38+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/10259143299219howtousethewe-mzlbywiujuh8",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/10259143299219howtousethewe-mzlbywiujuh8",
       "locale": "en-us"
     },
     "4414496579475": {
@@ -2920,10 +2920,10 @@
     "360056356414": {
       "id": 360056356414,
       "slug": "360056356414-How-to-use-Scrolling-Website-App",
-      "hash_val": "6ca5772de013100887bc4cfc2a3ba2f47b842fe6cf664d2fc176ea1a853bca29",
-      "updated_at": "2026-12-15T21:03:10+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360056356414howtousescrolli-9n4m4wii8vp1",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360056356414howtousescrolli-9n4m4wii8vp1",
+      "hash_val": "a2047bb06a5acecb18c5d25c0fd00619e34d9442c81923a3310be0c2267095b8",
+      "updated_at": "2026-12-16T16:50:06+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360056356414howtousescrolli-ajcv89oyv1yn",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360056356414howtousescrolli-ajcv89oyv1yn",
       "locale": "en-us"
     },
     "360055900513": {
@@ -3064,19 +3064,19 @@
     "360049156234": {
       "id": 360049156234,
       "slug": "360049156234-How-to-Use-the-Currency-Exchange-App",
-      "hash_val": "931f77ac9495a5b0196b264339329b400c4db71500a2f8f9e4c71c30dc18242f",
-      "updated_at": "2026-12-15T21:19:09+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049156234howtousethecurr-gvar5njiq67s",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049156234howtousethecurr-gvar5njiq67s",
+      "hash_val": "43fc47922859ce4acd62bd2368744eda6fd96fe195db1739ba181363e6c668bf",
+      "updated_at": "2026-12-16T16:48:32+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049156234howtousethecurr-pjjxiuougbcj",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049156234howtousethecurr-pjjxiuougbcj",
       "locale": "en-us"
     },
     "360049919933": {
       "id": 360049919933,
       "slug": "360049919933-How-to-Use-the-Crypto-Index-Crypto-Exchange-App",
-      "hash_val": "4d14875c931326b8d41634b36d99cd6e04ba0cf8c321137c1e4bdbcd940eb5ea",
-      "updated_at": "2026-12-15T21:26:22+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049919933howtousethecryp-kjnxotrowhea",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049919933howtousethecryp-kjnxotrowhea",
+      "hash_val": "3d07c750a1012d5a681b825c97b6428f1189e92f444768ec1e70cd908bf5621b",
+      "updated_at": "2026-12-16T16:51:28+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049919933howtousethecryp-zaq5i3zlnypy",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049919933howtousethecryp-zaq5i3zlnypy",
       "locale": "en-us"
     },
     "360049155994": {

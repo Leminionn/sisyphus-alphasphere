@@ -3,7 +3,7 @@
 **Article ID:** 11784310183571
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/11784310183571-How-to-Use-the-Waitwhile-App
-**Last Updated:** 2026-12-14T15:43:25+00:00
+**Last Updated:** 2026-12-16T16:51:43+00:00
 ---
 
 [Waitwhile](https://waitwhile.com/) lets your customers join your waitlist by scanning a QR code or from a link you text them, even before they arrive. With the Waitwhile app, your screens show that waitlist live, with an optional QR code so people in the room can join it right from the screen.

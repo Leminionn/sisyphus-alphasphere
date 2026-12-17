@@ -3,7 +3,7 @@
 **Article ID:** 10259143299219
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/10259143299219-How-to-Use-the-Website-Screenshot-app
-**Last Updated:** 2026-12-15T20:43:24+00:00
+**Last Updated:** 2026-12-16T16:44:38+00:00
 ---
 
 With the Website Screenshot App, you can capture a screenshot on the URL link and send it to a digital signage screen.
