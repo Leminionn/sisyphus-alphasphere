@@ -3,7 +3,7 @@
 **Article ID:** 360060919453
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360060919453-How-to-Use-the-Zendesk-App
-**Last Updated:** 2026-11-25T18:06:49+00:00
+**Last Updated:** 2026-12-17T20:43:22+00:00
 ---
 
 Zendesk is a customer service platform for managing support tickets, chat and help centers. With the Zendesk app, it's possible to display your Zendesk dashboards and views on your digital signs, so your support team can keep an eye on queues and performance without opening a laptop.

@@ -3,7 +3,7 @@
 **Article ID:** 28295074995859
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/28295074995859-How-to-Manage-and-Edit-Your-Playlist-Settings
-**Last Updated:** 2026-11-25T17:58:11+00:00
+**Last Updated:** 2026-12-17T20:43:44+00:00
 ---
 
 ### This guide will show you how to manage and edit your playlist settings in OptiSigns.

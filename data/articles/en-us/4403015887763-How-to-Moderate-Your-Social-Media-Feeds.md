@@ -3,7 +3,7 @@
 **Article ID:** 4403015887763
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/4403015887763-How-to-Moderate-Your-Social-Media-Feeds
-**Last Updated:** 2026-11-25T18:00:52+00:00
+**Last Updated:** 2026-12-17T20:44:06+00:00
 ---
 
 When you display a social media feed on your screens, you may want to check posts before your audience sees them. This is especially useful for hashtag feeds, where anyone can post content that shows up on your wall.

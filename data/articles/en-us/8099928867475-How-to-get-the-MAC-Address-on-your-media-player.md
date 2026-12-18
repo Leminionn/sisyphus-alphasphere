@@ -3,7 +3,7 @@
 **Article ID:** 8099928867475
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/8099928867475-How-to-get-the-MAC-Address-on-your-media-player
-**Last Updated:** 2026-11-25T17:25:30+00:00
+**Last Updated:** 2026-12-17T20:44:09+00:00
 ---
 
 If your IT team is looking for the MAC address on your media player, you can follow this article to get the MAC Address on your devices.

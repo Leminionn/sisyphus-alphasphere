@@ -3,7 +3,7 @@
 **Article ID:** 12947300131731
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/12947300131731-Show-Hide-downloading-status-on-your-Player
-**Last Updated:** 2026-11-25T16:56:40+00:00
+**Last Updated:** 2026-12-17T20:43:38+00:00
 ---
 
 With Android, Fire TV, Windows, Linux, and Raspberry Pi players, you can set to show/hide downloads.

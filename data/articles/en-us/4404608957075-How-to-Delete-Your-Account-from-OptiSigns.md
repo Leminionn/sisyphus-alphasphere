@@ -3,7 +3,7 @@
 **Article ID:** 4404608957075
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/4404608957075-How-to-Delete-Your-Account-from-OptiSigns
-**Last Updated:** 2026-11-25T18:02:46+00:00
+**Last Updated:** 2026-12-17T20:44:07+00:00
 ---
 
 When you delete your OptiSigns account, everything in it is permanently deleted: your screens, files, playlists, schedules, Designer content, proof of play data and users. This can't be undone, and our support team can't restore a deleted account.

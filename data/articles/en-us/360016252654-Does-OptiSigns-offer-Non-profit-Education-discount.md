@@ -3,7 +3,7 @@
 **Article ID:** 360016252654
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360016252654-Does-OptiSigns-offer-Non-profit-Education-discount
-**Last Updated:** 2026-11-25T16:57:19+00:00
+**Last Updated:** 2026-12-17T15:40:57+00:00
 ---
 
 Yes, we are supportive of nonprofit organizations and organizations in the education field.

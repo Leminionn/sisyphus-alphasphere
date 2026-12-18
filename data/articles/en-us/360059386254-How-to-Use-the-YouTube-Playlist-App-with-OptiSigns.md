@@ -3,7 +3,7 @@
 **Article ID:** 360059386254
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360059386254-How-to-Use-the-YouTube-Playlist-App-with-OptiSigns
-**Last Updated:** 2026-11-25T17:55:35+00:00
+**Last Updated:** 2026-12-17T20:43:21+00:00
 ---
 
 Putting YouTube playlist on your digital signs screens is easy with OptiSigns.  

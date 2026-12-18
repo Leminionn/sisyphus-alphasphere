@@ -3,7 +3,7 @@
 **Article ID:** 4403332894867
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/4403332894867-Setting-Up-Audit-Logging
-**Last Updated:** 2026-11-25T17:54:46+00:00
+**Last Updated:** 2026-12-17T20:44:06+00:00
 ---
 
 With the Pro Plus, Engage, or Enterprise Plan, you can enable our Audit Log feature. This will log who has made what changes to your account.

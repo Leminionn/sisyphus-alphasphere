@@ -3,7 +3,7 @@
 **Article ID:** 29232460955539
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/29232460955539-How-to-Create-an-Attract-Screen-for-Your-Kiosk
-**Last Updated:** 2026-11-25T17:32:24+00:00
+**Last Updated:** 2026-12-17T20:43:45+00:00
 ---
 
 #### Are you looking to bring your interactive kiosk to life and engage passersby with your product? Or, do you have promotional content that you'd like to showcase while the kiosk is idle? Let’s create an appealing visual display to enhance engagement and capture the attention of your audience.

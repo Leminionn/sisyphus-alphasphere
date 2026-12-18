@@ -3,7 +3,7 @@
 **Article ID:** 4404827608467
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/4404827608467-How-to-unpin-OptiSigns-app-on-your-Managed-Android-Stick-Player
-**Last Updated:** 2026-11-25T17:25:11+00:00
+**Last Updated:** 2026-12-17T20:44:08+00:00
 ---
 
 OptiSigns app can be pinned so that it will always stay on top of your Managed Android Stick Player.

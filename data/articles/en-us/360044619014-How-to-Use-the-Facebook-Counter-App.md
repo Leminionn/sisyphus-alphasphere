@@ -3,7 +3,7 @@
 **Article ID:** 360044619014
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360044619014-How-to-Use-the-Facebook-Counter-App
-**Last Updated:** 2026-11-25T18:08:29+00:00
+**Last Updated:** 2026-12-17T20:43:18+00:00
 ---
 
 * [What You'll Need](#WhatYouNeed)
