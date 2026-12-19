@@ -3,7 +3,7 @@
 **Article ID:** 360046356113
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles
-**Last Updated:** 2026-11-25T17:56:42+00:00
+**Last Updated:** 2026-12-18T17:07:20+00:00
 ---
 
 |  |

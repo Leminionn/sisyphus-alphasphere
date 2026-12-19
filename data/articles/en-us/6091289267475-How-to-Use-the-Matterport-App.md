@@ -3,7 +3,7 @@
 **Article ID:** 6091289267475
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/6091289267475-How-to-Use-the-Matterport-App
-**Last Updated:** 2026-12-17T20:43:26+00:00
+**Last Updated:** 2026-12-18T19:38:29+00:00
 ---
 
 Matterport turns real spaces into interactive 3D tours. With the Matterport app, it's possible to show those tours on your digital signs, so you can showcase a property, venue, store or facility in your lobby, showroom or sales office.

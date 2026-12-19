@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-18T08:40:37.728487+00:00",
+  "last_sync": "2026-12-19T08:23:51.560245+00:00",
   "articles": {
     "53216900345875": {
       "id": 53216900345875,
@@ -1426,10 +1426,10 @@
     "360046356113": {
       "id": 360046356113,
       "slug": "360046356113-Advanced-Security-Managing-User-Roles",
-      "hash_val": "73f7fcc3f7979df253638be7b96cfc3ba473b8d53eff10c75ce91745c00d8ba1",
-      "updated_at": "2026-11-25T17:56:42+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360046356113advancedsecurit-ve8mqvp3qbgf",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360046356113advancedsecurit-ve8mqvp3qbgf",
+      "hash_val": "f486fc566ead35db82481914ebb44884d8570dc31b32cf9bf04ee1920cdf0d87",
+      "updated_at": "2026-12-18T17:07:20+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360046356113advancedsecurit-v4ptf7yr0tdz",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360046356113advancedsecurit-v4ptf7yr0tdz",
       "locale": "en-us"
     },
     "360044614514": {
@@ -1975,10 +1975,10 @@
     "4414553099667": {
       "id": 4414553099667,
       "slug": "4414553099667-GraphQL-API-Tutorial-Pair-and-Assign-Content-to-Screen",
-      "hash_val": "378fd3ce69619179e93b7249a5db85751fd79d5cfa35fc04a8236479f2fa6dda",
-      "updated_at": "2026-12-17T22:29:34+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/4414553099667graphqlapituto-v9p0bv40fubp",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/4414553099667graphqlapituto-v9p0bv40fubp",
+      "hash_val": "cfe4b60dfe6b5e9f0e56f20039c797646f4628b791da6c6850262989a8bd5121",
+      "updated_at": "2026-12-18T17:38:45+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/4414553099667graphqlapituto-fthvwtbmldec",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/4414553099667graphqlapituto-fthvwtbmldec",
       "locale": "en-us"
     },
     "4403015887763": {
@@ -2623,10 +2623,10 @@
     "6091289267475": {
       "id": 6091289267475,
       "slug": "6091289267475-How-to-Use-the-Matterport-App",
-      "hash_val": "ec81b09f25a103a2e82fc612532a708886313bf26d2f02a73c33bba53c3358e4",
-      "updated_at": "2026-12-17T20:43:26+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/6091289267475howtousethemat-7jxba2hazqmy",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/6091289267475howtousethemat-7jxba2hazqmy",
+      "hash_val": "757c41a833e32d4b4acabb3498898596d6e1b47fdeffcdb94dd50fb534f703c2",
+      "updated_at": "2026-12-18T19:38:29+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/6091289267475howtousethemat-j3mse6ffx98k",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/6091289267475howtousethemat-j3mse6ffx98k",
       "locale": "en-us"
     },
     "6086986017299": {
@@ -2893,10 +2893,10 @@
     "360060919453": {
       "id": 360060919453,
       "slug": "360060919453-How-to-Use-the-Zendesk-App",
-      "hash_val": "cadd7de0b01d26922ffed545d9ab0a6b68608d44fc742fe4050f4b56612fb2cb",
-      "updated_at": "2026-12-17T20:43:22+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360060919453howtousethezend-pphe6nepux3r",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360060919453howtousethezend-pphe6nepux3r",
+      "hash_val": "b481a490dae87dc5ecbffb44e13f9097f958e706eeab40550275efe303ea9baf",
+      "updated_at": "2026-12-18T19:36:50+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360060919453howtousethezend-y966zx3djeku",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360060919453howtousethezend-y966zx3djeku",
       "locale": "en-us"
     },
     "360058855273": {
@@ -3055,10 +3055,10 @@
     "360049159814": {
       "id": 360049159814,
       "slug": "360049159814-How-to-Use-the-Walls-io-App",
-      "hash_val": "548fbcbb75fda098d4293c212cc4ef4bdc0f185e5fc3b027d6afe6ec2f114e85",
-      "updated_at": "2026-12-17T20:43:19+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049159814howtousethewall-25w9modrokrq",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049159814howtousethewall-25w9modrokrq",
+      "hash_val": "721ebe34b82e89f6858468caa2b10d1f99a3cea86af56db11cf52ebcfb5aab0f",
+      "updated_at": "2026-12-18T19:33:22+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049159814howtousethewall-w9h2o6hkckbp",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360049159814howtousethewall-w9h2o6hkckbp",
       "locale": "en-us"
     },
     "360049156234": {
@@ -3136,10 +3136,10 @@
     "360046859534": {
       "id": 360046859534,
       "slug": "360046859534-How-to-Use-the-Twitch-App",
-      "hash_val": "066014dff105af41507e05226cdfe6347cc01ac71413e55aa04f6cb5a9239bd5",
-      "updated_at": "2026-11-25T18:08:25+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360046859534howtousethetwit-bibze4usyyc8",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360046859534howtousethetwit-bibze4usyyc8",
+      "hash_val": "e70b8b4a1992bfec8ee63dfaab8f7d7134412128e42327dbc54ed2504f622b59",
+      "updated_at": "2026-12-18T19:35:06+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360046859534howtousethetwit-tm6lf0bmi4zl",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360046859534howtousethetwit-tm6lf0bmi4zl",
       "locale": "en-us"
     },
     "360044619014": {

@@ -3,7 +3,7 @@
 **Article ID:** 360049159814
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360049159814-How-to-Use-the-Walls-io-App
-**Last Updated:** 2026-12-17T20:43:19+00:00
+**Last Updated:** 2026-12-18T19:33:22+00:00
 ---
 
 With the Walls.io app, it's possible to show your Walls.io social media wall on your screens. Collect posts from your social channels and hashtags in Walls.io, then display them on your digital signs by pasting in your wall's URL.

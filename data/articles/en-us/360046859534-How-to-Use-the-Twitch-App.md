@@ -3,7 +3,7 @@
 **Article ID:** 360046859534
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360046859534-How-to-Use-the-Twitch-App
-**Last Updated:** 2026-11-25T18:08:25+00:00
+**Last Updated:** 2026-12-18T19:35:06+00:00
 ---
 
 Twitch is home to far more than game streaming. Channels cover music, talk shows, sports, creative work and live classes. With the Twitch app, it's possible to play any public Twitch channel on your digital signs, with or without the live chat beside it.
