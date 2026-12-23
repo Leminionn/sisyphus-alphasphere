@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-22T09:25:42.575073+00:00",
+  "last_sync": "2026-12-23T08:59:51.321022+00:00",
   "articles": {
     "53216900345875": {
       "id": 53216900345875,
@@ -1705,10 +1705,10 @@
     "28295074995859": {
       "id": 28295074995859,
       "slug": "28295074995859-How-to-Manage-and-Edit-Your-Playlist-Settings",
-      "hash_val": "1127c838f2eb3d761cccc4d7f3d881412934238eccb509e7a8a02a60704a629a",
-      "updated_at": "2026-12-17T20:43:44+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28295074995859howtomanagean-9r0rwd14ub7k",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28295074995859howtomanagean-9r0rwd14ub7k",
+      "hash_val": "843d614c5ecd9e866e581aeee73cf207586593b764c4be9c3cade14a08804c14",
+      "updated_at": "2026-12-23T01:43:13+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28295074995859howtomanagean-iqgnkf69dr8q",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/28295074995859howtomanagean-iqgnkf69dr8q",
       "locale": "en-us"
     },
     "28026588373139": {
