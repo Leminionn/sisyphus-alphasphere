@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-23T08:59:51.321022+00:00",
+  "last_sync": "2026-12-24T09:12:00.935548+00:00",
   "articles": {
     "53216900345875": {
       "id": 53216900345875,
@@ -1408,10 +1408,10 @@
     "360047275934": {
       "id": 360047275934,
       "slug": "360047275934-Whitelist-OptiSigns-IP-Addresses-Ports",
-      "hash_val": "0724802914b04429fd4ba4fe18cdf4a01ff84a03c28ca8ec2c3b5a75f28df6d0",
-      "updated_at": "2026-12-15T15:58:53+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360047275934whitelistoptisi-remmsw6nqd1q",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360047275934whitelistoptisi-remmsw6nqd1q",
+      "hash_val": "e7233665852b4d9427a9d4b96c251e8f68082097fd8b51778146f666a6d52602",
+      "updated_at": "2026-12-23T17:50:27+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360047275934whitelistoptisi-9eop2akiotdt",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360047275934whitelistoptisi-9eop2akiotdt",
       "locale": "en-us"
     },
     "360047232054": {
