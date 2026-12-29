@@ -3,7 +3,7 @@
 **Article ID:** 360055486554
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices
-**Last Updated:** 2026-12-07T21:34:27+00:00
+**Last Updated:** 2026-12-28T22:09:04+00:00
 ---
 
 Reboot a screen, take a screenshot of what it's showing, change its Wi-Fi or time zone, or see it live and use it, all from the OptiSigns portal or the OptiSigns Admin app on your phone. You can also send the same command to many screens at once.
@@ -16,7 +16,7 @@ These remote management tools come preinstalled on OptiSigns players such as the
 
 * An OptiSigns [Pro Plus](https://www.optisigns.com/pricing) plan or higher.
 * A screen that is paired and online. Commands can't reach a screen that is offline or powered off.
-* To send commands to many screens at once: **Enable Remote Command** turned on by the account's Owner or Super Admin, and devices running a supported player version (see [Send Commands to Many Screens at Once](#SendCommandsToManyScreensAtOnce)).
+* To send commands to many screens at once: remote commands enabled for your account by our support team, **Enable Remote Command** turned on by the account's Owner or Super Admin, and devices running a supported player version (see [Send Commands to Many Screens at Once](#SendCommandsToManyScreensAtOnce)).
 * To control a screen from your phone: the [OptiSigns Admin app](https://www.optisigns.com/mobile-app), version 1.6.87 or later, and permission to edit the screen.
 
 ---
@@ -123,7 +123,7 @@ It works on Windows, Linux, Raspberry Pi and macOS players, and on Android devic
 
 ### Turn On Remote Commands for Your Account
 
-Remote command execution is off by default. For security reasons, only the account's Owner or Super Admin can turn it on or off.
+Remote command execution is off by default. For security reasons, our support team needs to enable it for your account first. To request it, contact [support@optisigns.com](mailto:support@optisigns.com). Once it is enabled, only the account's Owner or Super Admin can turn it on or off.
 
 Go to [Preferences](https://app.optisigns.com/app/s/preference-settings) and check **Enable Remote Command**.
 
@@ -172,7 +172,7 @@ Check that the screen is online. An offline screen shows no command buttons. If 
 
 #### Execute Remote Commands Is Missing From the Screens Menu
 
-The account's Owner or Super Admin needs to check **Enable Remote Command** in [Preferences](https://app.optisigns.com/app/s/preference-settings). The menu item is also only shown to account owners and admins.
+Our support team needs to enable remote commands for your account. To request it, contact [support@optisigns.com](mailto:support@optisigns.com). Then the account's Owner or Super Admin needs to check **Enable Remote Command** in [Preferences](https://app.optisigns.com/app/s/preference-settings). The menu item is also only shown to account owners and admins.
 
 #### "Execute Remote Command Is Disabled"
 

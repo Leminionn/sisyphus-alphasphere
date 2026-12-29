@@ -3,7 +3,7 @@
 **Article ID:** 4414563797139
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/4414563797139-Generate-Manage-an-OptiSigns-API-Key
-**Last Updated:** 2026-11-25T17:58:26+00:00
+**Last Updated:** 2026-12-28T19:53:42+00:00
 ---
 
 In order to use the API, you will need first get an API key. To get an API key, you can either use the link below, or click the **API Keys** button in the side menu of account management on the OptiSigns portal.
@@ -11,7 +11,7 @@ In order to use the API, you will need first get an API key. To get an API key, 
 |  |
 | --- |
 | **NOTE** |
-| In order to generate an API Key, you must:   * Be on the OptiSigns [**Pro Plus plan or above**](https://www.optisigns.com/pricing) * Be the **Account Owner** or **Super Admin** * Not be using a white-labeled portal |
+| In order to generate an API Key, you must:   * Be on the OptiSigns [**Pro Plus plan or above**](https://www.optisigns.com/pricing) * Not be on a free trial * Be the **Account Owner** or **Super Admin** * Not be using a white-labeled portal |
 
 To get an Within OptiSigns, click the profile menu on the top right, go to **More**, then **API Keys**.
 

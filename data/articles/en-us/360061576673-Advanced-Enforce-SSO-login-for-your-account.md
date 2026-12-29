@@ -3,7 +3,7 @@
 **Article ID:** 360061576673
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360061576673-Advanced-Enforce-SSO-login-for-your-account
-**Last Updated:** 2026-12-17T20:43:50+00:00
+**Last Updated:** 2026-12-28T17:02:24+00:00
 ---
 
 By default, OptiSigns allows the use of Google, Facebook, or Microsoft accounts to access the OptiSigns portal:
@@ -28,6 +28,8 @@ Clicking on this will display several drop down options:
 Selecting either option will require any users logging on to OptiSigns to do so with their Google or Microsoft account. If a user tries to log in in any other way, they'll receive this error:
 
 For more information, see our guide on [**User Management**](https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles#AddingorInviting).
+
+While SSO is enforced, team members can't sign in with a password or an email link, and they can't reset their password. If they use **Forgot Password?**, we email them instructions for signing in with SSO instead of a reset link. Admins can't reset a member's password in **Account Members** either. The account Owner can still sign in with a password and reset it. For more sign-in help, see [Forgot Your Password or Didn't Get the Reset Email](https://support.optisigns.com/hc/en-us/articles/59039625496211#CompanySSO).
 
 **Notes:** You will have to use the official <https://app.optisigns.com/> to log in to enforce SSO. You cannot use a custom domain with Enforce SSO, as the custom domain URL does not have an SSO login.
 

@@ -3,7 +3,7 @@
 **Article ID:** 360034883113
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360034883113-Working-with-Teams-and-Security-Levels
-**Last Updated:** 2026-11-25T17:18:22+00:00
+**Last Updated:** 2026-12-28T16:27:26+00:00
 ---
 
 With OptiSigns, you can set up Teams, invite other users / account members and set security levels.  
@@ -50,6 +50,8 @@ Notice the team is created.
 
 You can edit the team any time by clicking the ... menu and select Update Team.  
 There you can change team's Name, # of screens allocation.
+
+The screens you give a team are reserved for that team, even before it pairs them. If you see "You have reached the maximum number of screens" but you have fewer screens paired than your plan allows, look for a team that isn't using all of its screens. Select **Update Team** and lower its **Number of screens limit** to free them up.
 
 ## **Invite members to teams**
 

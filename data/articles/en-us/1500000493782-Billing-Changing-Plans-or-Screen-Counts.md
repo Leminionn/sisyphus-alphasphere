@@ -3,7 +3,7 @@
 **Article ID:** 1500000493782
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/1500000493782-Billing-Changing-Plans-or-Screen-Counts
-**Last Updated:** 2026-12-07T21:28:22+00:00
+**Last Updated:** 2026-12-28T17:46:41+00:00
 ---
 
 You can change your plan, add or remove screens, and switch between Monthly and Yearly billing at any time from **Subscription Plan** in your account settings. A change that costs more is charged today. A change that costs less is scheduled for your next renewal: you keep your current plan and screens until then, and nothing is charged or credited today.

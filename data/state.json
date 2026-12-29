@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-28T10:12:13.283207+00:00",
+  "last_sync": "2026-12-29T09:54:38.337726+00:00",
   "articles": {
     "53216900345875": {
       "id": 53216900345875,
@@ -175,10 +175,10 @@
     "40736654972563": {
       "id": 40736654972563,
       "slug": "40736654972563-OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide",
-      "hash_val": "a934129e7045f244ddb4012728b30614fcb950e33d78b311b7032735ff3798c8",
-      "updated_at": "2026-12-04T20:40:15+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/40736654972563optisignsprop-t7ryyjeuq8b1",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/40736654972563optisignsprop-t7ryyjeuq8b1",
+      "hash_val": "e767f194c631555110e5322659af133b59d4dde610527d8bccfedb821fc3575b",
+      "updated_at": "2026-12-28T22:09:49+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/40736654972563optisignsprop-vdfboxg63m54",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/40736654972563optisignsprop-vdfboxg63m54",
       "locale": "en-us"
     },
     "40671590645651": {
@@ -238,10 +238,10 @@
     "38062664690195": {
       "id": 38062664690195,
       "slug": "38062664690195-Tagging-in-OptiSigns",
-      "hash_val": "e66b66124407dbfbc95f50330a7973541bc75e064ebef6bd962f38aa29eba6e0",
-      "updated_at": "2026-12-04T20:40:10+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/38062664690195tagginginopti-oyakczv3slz3",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/38062664690195tagginginopti-oyakczv3slz3",
+      "hash_val": "fe84b5ec74cd4ebc4b0072d6e29eebe35197698cdfd7cfb78bcc6958a8a89568",
+      "updated_at": "2026-12-28T22:09:04+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/38062664690195tagginginopti-f0kx8xcl4077",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/38062664690195tagginginopti-f0kx8xcl4077",
       "locale": "en-us"
     },
     "37966066335891": {
@@ -292,10 +292,10 @@
     "33940834613139": {
       "id": 33940834613139,
       "slug": "33940834613139-What-Do-I-Get-With-an-OptiSigns-Free-Plan",
-      "hash_val": "e1c43722655f9c1707f4085db81543cd08d3ebc255d5bc5d03461befa2398ab8",
-      "updated_at": "2026-11-25T17:31:29+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/33940834613139whatdoigetwit-qeb3al4j8702",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/33940834613139whatdoigetwit-qeb3al4j8702",
+      "hash_val": "04ca2678b5a0af526d7ebc1bf01df72b271e45000c5f591ff10b7c8517ea6801",
+      "updated_at": "2026-12-28T17:46:44+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/33940834613139whatdoigetwit-cgtzz7456a37",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/33940834613139whatdoigetwit-cgtzz7456a37",
       "locale": "en-us"
     },
     "33382537925267": {
@@ -508,10 +508,10 @@
     "27458261258387": {
       "id": 27458261258387,
       "slug": "27458261258387-Move-Screens-or-Devices-from-One-Account-to-Another",
-      "hash_val": "9c0dc402313654c8b4633bf36702930baa071c3e88cc331d719bfa48d76e49a8",
-      "updated_at": "2026-11-25T17:26:29+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/27458261258387movescreensor-5jgb1dno462f",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/27458261258387movescreensor-5jgb1dno462f",
+      "hash_val": "6dab68ef2bcf56d42432b436426ea17d304225ee8662120c113fdd80fe127895",
+      "updated_at": "2026-12-28T17:09:47+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/27458261258387movescreensor-llipprbhsgme",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/27458261258387movescreensor-llipprbhsgme",
       "locale": "en-us"
     },
     "27356288211859": {
@@ -715,10 +715,10 @@
     "18823504383891": {
       "id": 18823504383891,
       "slug": "18823504383891-OptiSigns-Getting-Started-Guide",
-      "hash_val": "dc79486d34ac131deb0ee875814c416c3e66bf7751d6eda613ba38aaf84cf108",
-      "updated_at": "2026-12-08T23:06:48+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/18823504383891optisignsgett-hi56rbuqh6pe",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/18823504383891optisignsgett-hi56rbuqh6pe",
+      "hash_val": "b66e3ef98ca29f3597f31ba1ed23342ed584010dd418d17c94d6453dc22d4fac",
+      "updated_at": "2026-12-28T17:02:22+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/18823504383891optisignsgett-lajg2xgu5mf8",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/18823504383891optisignsgett-lajg2xgu5mf8",
       "locale": "en-us"
     },
     "18399492388371": {
@@ -1228,10 +1228,10 @@
     "360061576673": {
       "id": 360061576673,
       "slug": "360061576673-Advanced-Enforce-SSO-login-for-your-account",
-      "hash_val": "5d0839d5bc7c6dcf6d7af91565f692d033e185129a52051825cda01205f38d64",
-      "updated_at": "2026-12-17T20:43:50+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360061576673advancedenforce-0gj572ca275s",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360061576673advancedenforce-0gj572ca275s",
+      "hash_val": "9d29e61c648172bfa087530b8254fa9fc721ed8428bd3ff499d89faab9c7cd44",
+      "updated_at": "2026-12-28T17:02:24+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360061576673advancedenforce-2r1ccj7syn83",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360061576673advancedenforce-2r1ccj7syn83",
       "locale": "en-us"
     },
     "360059386254": {
@@ -1246,10 +1246,10 @@
     "1500000493782": {
       "id": 1500000493782,
       "slug": "1500000493782-Billing-Changing-Plans-or-Screen-Counts",
-      "hash_val": "35f1855305bd225e01f63a542426e5d4b3423933065cb6ca55f59a60243a50ec",
-      "updated_at": "2026-12-07T21:28:22+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500000493782billingchangin-oow3a6d7hw8x",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500000493782billingchangin-oow3a6d7hw8x",
+      "hash_val": "877fcbda02421023b45f26eff33bc9f66f491d1bfa0a6fa7caa6c121100f959c",
+      "updated_at": "2026-12-28T17:46:41+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500000493782billingchangin-gf5rnvehkl8a",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/1500000493782billingchangin-gf5rnvehkl8a",
       "locale": "en-us"
     },
     "1500000485202": {
@@ -1336,10 +1336,10 @@
     "360055486554": {
       "id": 360055486554,
       "slug": "360055486554-Remotely-Control-and-Command-OptiSigns-Devices",
-      "hash_val": "c77361d0fe6b7d0a48be53df59f2988f617a9a9c5d4ffe702cb2f34857c7c011",
-      "updated_at": "2026-12-07T21:34:27+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360055486554remotelycontrol-2mo1ztdymdka",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360055486554remotelycontrol-2mo1ztdymdka",
+      "hash_val": "96a7ff599eba99b58eced33df201ccb9a40c3a72212104d8a069d051f7ccd204",
+      "updated_at": "2026-12-28T22:09:04+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360055486554remotelycontrol-8s1ulsoidswj",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360055486554remotelycontrol-8s1ulsoidswj",
       "locale": "en-us"
     },
     "360057146573": {
@@ -1372,10 +1372,10 @@
     "360056090593": {
       "id": 360056090593,
       "slug": "360056090593-OptiSigns-Side-Menu-Options",
-      "hash_val": "a78a973ac8a55b934397b8c27bf8103f04e29c05cf139a65db079d7734618c0f",
-      "updated_at": "2026-11-25T17:24:23+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360056090593optisignssideme-gtnbuxvnw14u",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360056090593optisignssideme-gtnbuxvnw14u",
+      "hash_val": "5b2e0fce600cc9775a42c17a61006817a0d5719085ac5fb598b63c114e53875b",
+      "updated_at": "2026-12-28T22:09:03+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360056090593optisignssideme-ow35omsi9p6p",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360056090593optisignssideme-ow35omsi9p6p",
       "locale": "en-us"
     },
     "360051745633": {
@@ -1399,10 +1399,10 @@
     "360048914673": {
       "id": 360048914673,
       "slug": "360048914673-Edit-Screen-What-Does-Each-Option-Do",
-      "hash_val": "b1fb6f8a06ef9ce72bc441eb0b2655ac9796e54ba6c93172935764d0e778d72c",
-      "updated_at": "2026-12-10T21:10:18+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360048914673editscreenwhatd-soew3yx8ew9d",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360048914673editscreenwhatd-soew3yx8ew9d",
+      "hash_val": "d409181fc142c816d8a170ece9260f76c0f24df80e242bc79b2674f5080da5b1",
+      "updated_at": "2026-12-28T17:46:51+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360048914673editscreenwhatd-94dv496cwne9",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360048914673editscreenwhatd-94dv496cwne9",
       "locale": "en-us"
     },
     "360047275934": {
@@ -1426,10 +1426,10 @@
     "360046356113": {
       "id": 360046356113,
       "slug": "360046356113-Advanced-Security-Managing-User-Roles",
-      "hash_val": "f486fc566ead35db82481914ebb44884d8570dc31b32cf9bf04ee1920cdf0d87",
-      "updated_at": "2026-12-18T17:07:20+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360046356113advancedsecurit-v4ptf7yr0tdz",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360046356113advancedsecurit-v4ptf7yr0tdz",
+      "hash_val": "05a5bf7cb865a4d8da9587438ccfbb19a4a631c4020bacbeb8147cc3b86e9c6e",
+      "updated_at": "2026-12-28T17:02:25+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360046356113advancedsecurit-ma53ovp0v2fj",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360046356113advancedsecurit-ma53ovp0v2fj",
       "locale": "en-us"
     },
     "360044614514": {
@@ -1543,10 +1543,10 @@
     "360037391854": {
       "id": 360037391854,
       "slug": "360037391854-How-to-Display-Content-From-Websites-That-Require-a-Login",
-      "hash_val": "b4758f7063ba9bc94beb7b7f3e4c4da5ce93e7bceef6695d722fea7d7441418d",
-      "updated_at": "2026-12-10T17:55:16+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360037391854howtodisplaycon-5663vs3sbg6m",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360037391854howtodisplaycon-5663vs3sbg6m",
+      "hash_val": "824d4c6348a0afee5744fa5a4cb1821c53cca134694009ed386c6c20684030d2",
+      "updated_at": "2026-12-28T17:46:24+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360037391854howtodisplaycon-9662l2m99td7",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360037391854howtodisplaycon-9662l2m99td7",
       "locale": "en-us"
     },
     "360035538093": {
@@ -1561,10 +1561,10 @@
     "360034883113": {
       "id": 360034883113,
       "slug": "360034883113-Working-with-Teams-and-Security-Levels",
-      "hash_val": "9b2ea7ac8be796f2debbf90c73f7a026aadd4d26fbbca06963b3e92249c3434a",
-      "updated_at": "2026-11-25T17:18:22+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360034883113workingwithteam-0y9xuccur28p",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360034883113workingwithteam-0y9xuccur28p",
+      "hash_val": "69fb09b28393d424f9e7a40c32bfddc2d3f65c564384b5e740c744849248c690",
+      "updated_at": "2026-12-28T16:27:26+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360034883113workingwithteam-rl9wxc1uticv",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360034883113workingwithteam-rl9wxc1uticv",
       "locale": "en-us"
     },
     "360034379293": {
@@ -1750,10 +1750,10 @@
     "4414563797139": {
       "id": 4414563797139,
       "slug": "4414563797139-Generate-Manage-an-OptiSigns-API-Key",
-      "hash_val": "904e185de00d7a8ac17ee2fdf78ebeadffe2246a61586fa2cc85c452a105ca4b",
-      "updated_at": "2026-11-25T17:58:26+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/4414563797139generatemanage-y809y46ejmxs",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/4414563797139generatemanage-y809y46ejmxs",
+      "hash_val": "4319a6f2b70dc837ecf663d95e1c1a643b501b4cd95aa97ae558ab5a616fa683",
+      "updated_at": "2026-12-28T19:53:42+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/4414563797139generatemanage-rokdekhmtai5",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/4414563797139generatemanage-rokdekhmtai5",
       "locale": "en-us"
     },
     "360050855313": {
@@ -1831,10 +1831,10 @@
     "35626165056787": {
       "id": 35626165056787,
       "slug": "35626165056787-How-to-Contact-OptiSigns-Support",
-      "hash_val": "152c04b199ea5a6ae7564395371a5709cc288c738435d195fa08a5d520cd258b",
-      "updated_at": "2026-12-07T18:21:48+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35626165056787howtocontacto-7yd18mml98ta",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35626165056787howtocontacto-7yd18mml98ta",
+      "hash_val": "048f9b66b7b10716cb21d82303937f431a040c2b9d00726fb6ef61c1964449eb",
+      "updated_at": "2026-12-28T17:11:07+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35626165056787howtocontacto-95m94wfbufwv",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35626165056787howtocontacto-95m94wfbufwv",
       "locale": "en-us"
     },
     "29838866920211": {
@@ -1876,10 +1876,10 @@
     "4414563863827": {
       "id": 4414563863827,
       "slug": "4414563863827-Get-Started-with-OptiSigns-API",
-      "hash_val": "2e70880caea45dfd3dff89cd8b61a674743f9453e6f4a390da02a01f3dc5b3c2",
-      "updated_at": "2026-11-25T18:00:07+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/4414563863827getstartedwith-f7uxquhprhtf",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/4414563863827getstartedwith-f7uxquhprhtf",
+      "hash_val": "af72c2019f5086e981e6b497e323e46067f686ee0014efa6143301082d057401",
+      "updated_at": "2026-12-28T19:53:43+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/4414563863827getstartedwith-e32zmeo77qf7",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/4414563863827getstartedwith-e32zmeo77qf7",
       "locale": "en-us"
     },
     "1500002047642": {
@@ -2119,19 +2119,19 @@
     "360016990233": {
       "id": 360016990233,
       "slug": "360016990233-Multi-users-Invite-your-team-members-to-your-account",
-      "hash_val": "45cfe6652f32fe10c7a628a4647d16d835f630f89d41e0773a951115c1b6237e",
-      "updated_at": "2026-12-17T20:43:49+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016990233multiusersinvit-wwqywjel3dk2",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016990233multiusersinvit-wwqywjel3dk2",
+      "hash_val": "b0d0217aa655a37bbccbaca83496881aefe0c6340a5f4747fca7cfa8dedd86c6",
+      "updated_at": "2026-12-28T17:03:02+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016990233multiusersinvit-oto2soysmdly",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016990233multiusersinvit-oto2soysmdly",
       "locale": "en-us"
     },
     "360016374813": {
       "id": 360016374813,
       "slug": "360016374813-Set-Up-Add-or-Unpair-a-Screen",
-      "hash_val": "a28e16a816248ef39322d536a2e3fdd50594db716c0466ccae79bf39e53432d1",
-      "updated_at": "2026-11-25T18:01:47+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016374813setupaddorunpai-2ulgqrs9skff",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016374813setupaddorunpai-2ulgqrs9skff",
+      "hash_val": "24a11f255aacd80ec30e36f33eaa0c428533874605941b1a971dc022d6056e61",
+      "updated_at": "2026-12-28T17:46:46+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016374813setupaddorunpai-q3h7i72qaua9",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016374813setupaddorunpai-q3h7i72qaua9",
       "locale": "en-us"
     },
     "46299245284243": {
@@ -2191,10 +2191,10 @@
     "4404616314515": {
       "id": 4404616314515,
       "slug": "4404616314515-How-to-Change-Account-Owners",
-      "hash_val": "b175a5a440305d309ad52b1366db1c2d4091133e320cbe535c2e6df89605a466",
-      "updated_at": "2026-11-25T18:02:14+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/4404616314515howtochangeacc-cz15hz4adobw",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/4404616314515howtochangeacc-cz15hz4adobw",
+      "hash_val": "c70d8d565788bba4542c0a359bb6ebdc8a69e9407607981ff9dcfce2b4d97234",
+      "updated_at": "2026-12-28T17:10:52+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/4404616314515howtochangeacc-e23b7uqtvtz5",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/4404616314515howtochangeacc-e23b7uqtvtz5",
       "locale": "en-us"
     },
     "1500011891542": {
@@ -2254,10 +2254,10 @@
     "35577511423635": {
       "id": 35577511423635,
       "slug": "35577511423635-OptiSigns-Pro-Player-Advanced-Features",
-      "hash_val": "b8cf36607359edf56c165f079e731ab4c750f530530af6454c30127d3db36129",
-      "updated_at": "2026-12-08T23:31:51+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35577511423635optisignsprop-3zddv8676wkg",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35577511423635optisignsprop-3zddv8676wkg",
+      "hash_val": "09551874eec05f1eed3b3f7d9043cffea6f4fca01ed0fb280685ce0e2876379c",
+      "updated_at": "2026-12-28T22:09:03+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35577511423635optisignsprop-1l34i1tc4l64",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/35577511423635optisignsprop-1l34i1tc4l64",
       "locale": "en-us"
     },
     "14502378549907": {
@@ -2362,10 +2362,10 @@
     "360016981853": {
       "id": 360016981853,
       "slug": "360016981853-Creating-and-Using-Schedules-with-OptiSigns",
-      "hash_val": "0607b21986b859f5fc31d7886f6f8c14c693dab6ca76b98994d303dae2887b4e",
-      "updated_at": "2026-12-04T22:27:29+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016981853creatingandusin-ffajohokoeoi",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016981853creatingandusin-ffajohokoeoi",
+      "hash_val": "c34febd874397f2f186bf6b8be64e346c0ad69db4eab6de9b04f1fdd33b1f5a6",
+      "updated_at": "2026-12-28T17:46:48+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016981853creatingandusin-z3ag860j5zin",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016981853creatingandusin-z3ag860j5zin",
       "locale": "en-us"
     },
     "360016484473": {
@@ -3316,10 +3316,10 @@
     "360024859713": {
       "id": 360024859713,
       "slug": "360024859713-How-to-Display-Microsoft-Power-BI-Dashboards-Reports-with-OptiSigns",
-      "hash_val": "60e3b785cc412ac22020b9a3e66f202d6ac42a55e17100cb9cf2d313776e11b6",
-      "updated_at": "2026-11-25T18:09:41+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360024859713howtodisplaymic-q38mnfslam8m",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360024859713howtodisplaymic-q38mnfslam8m",
+      "hash_val": "a3d6013933f3beba056946767aecedc665b571d3488176d00f16a8a5a3f41c51",
+      "updated_at": "2026-12-28T18:19:51+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360024859713howtodisplaymic-k38b1d4b9095",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360024859713howtodisplaymic-k38b1d4b9095",
       "locale": "en-us"
     },
     "360023848334": {
@@ -3388,10 +3388,10 @@
     "53497007807251": {
       "id": 53497007807251,
       "slug": "53497007807251-Device-Management-and-Mass-Provisioning",
-      "hash_val": "488d214a6a898861d2081b1d0e07bd2faf48b52c7e999f5bac48a73e01731344",
-      "updated_at": "2026-11-25T17:47:47+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/53497007807251devicemanagem-3e3lh7yaswk8",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/53497007807251devicemanagem-3e3lh7yaswk8",
+      "hash_val": "9d6b5d3b73e07972a87e5464a8437b2fb0685609cae11b4dc4bb710963d734a4",
+      "updated_at": "2026-12-28T22:04:49+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/53497007807251devicemanagem-u5lzrlslg4j4",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/53497007807251devicemanagem-u5lzrlslg4j4",
       "locale": "en-us"
     },
     "53952018650515": {
@@ -3460,10 +3460,10 @@
     "55447693635731": {
       "id": 55447693635731,
       "slug": "55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns",
-      "hash_val": "a59b66640e1998605a1acf39594afd19f22d02e4d5e42b653a377c417976e2fb",
-      "updated_at": "2026-11-25T17:12:48+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/55447693635731howtodisplayg-a0fg6oqxynud",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/55447693635731howtodisplayg-a0fg6oqxynud",
+      "hash_val": "0e3b5f4d2311c682375e60e0cf3c834e4652c276580f79c5c23110f40cd74183",
+      "updated_at": "2026-12-28T18:19:10+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/55447693635731howtodisplayg-8dhkhtjk6w8g",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/55447693635731howtodisplayg-8dhkhtjk6w8g",
       "locale": "en-us"
     },
     "55709616003219": {
@@ -3523,10 +3523,10 @@
     "56493703696659": {
       "id": 56493703696659,
       "slug": "56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns",
-      "hash_val": "67d8ab645c4999fb6b139a208eb34b2d3150a97ffcc31f69cef663574b394a6b",
-      "updated_at": "2026-12-01T04:08:56+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56493703696659howtodisplayd-v1mjukswa87d",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56493703696659howtodisplayd-v1mjukswa87d",
+      "hash_val": "800f73689d667c24af159991dc2822394aa15ff6e71dd31551ec78b07196b9b8",
+      "updated_at": "2026-12-28T18:18:48+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56493703696659howtodisplayd-s33xqvfo0ukk",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/56493703696659howtodisplayd-s33xqvfo0ukk",
       "locale": "en-us"
     },
     "56987330525587": {
@@ -3590,6 +3590,42 @@
       "updated_at": "2026-12-11T18:06:45+00:00",
       "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58353855836307howtousetrash-kg9ek3uqbtgi",
       "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/58353855836307howtousetrash-kg9ek3uqbtgi",
+      "locale": "en-us"
+    },
+    "59043718910611": {
+      "id": 59043718910611,
+      "slug": "59043718910611-Mute-a-Screen-or-Change-Its-Volume",
+      "hash_val": "cb5edbfc17be8357d266adcafac51f2be4c999b67c2b2e345b751a57da70b681",
+      "updated_at": "2026-12-28T20:16:12+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/59043718910611muteascreenor-1drcdzljdgih",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/59043718910611muteascreenor-1drcdzljdgih",
+      "locale": "en-us"
+    },
+    "59043702015891": {
+      "id": 59043702015891,
+      "slug": "59043702015891-Get-a-New-Pairing-Code-for-Your-Screen",
+      "hash_val": "71c7754aa194f6d40a4f0000706067e876d9706f3e1773d20e7e44ef8f989d75",
+      "updated_at": "2026-12-28T20:24:28+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/59043702015891getanewpairin-wcy8rkvpsn8d",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/59043702015891getanewpairin-wcy8rkvpsn8d",
+      "locale": "en-us"
+    },
+    "59043693139603": {
+      "id": 59043693139603,
+      "slug": "59043693139603-OptiSigns-Plans-and-Pricing",
+      "hash_val": "0b51259a8ecefc7102868797244c837664277358ca0e35a2913e58d0e459e722",
+      "updated_at": "2026-12-28T20:08:12+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/59043693139603optisignsplan-00h5ohtkzj5z",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/59043693139603optisignsplan-00h5ohtkzj5z",
+      "locale": "en-us"
+    },
+    "59039625496211": {
+      "id": 59039625496211,
+      "slug": "59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email",
+      "hash_val": "9f85883f99250fa434f5b072f3a6b641b1d0253ebca471e9e7cecda8803640c9",
+      "updated_at": "2026-12-28T17:10:52+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/59039625496211forgotyourpas-3jwjcje7p5y7",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/59039625496211forgotyourpas-3jwjcje7p5y7",
       "locale": "en-us"
     }
   }

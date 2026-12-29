@@ -3,7 +3,7 @@
 **Article ID:** 360056090593
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360056090593-OptiSigns-Side-Menu-Options
-**Last Updated:** 2026-11-25T17:24:23+00:00
+**Last Updated:** 2026-12-28T22:09:03+00:00
 ---
 
 * [OptiSigns Devices](#OptiSigns)
@@ -117,7 +117,7 @@ Advanced Options
 * **Show Downloading Status**: By default, the download status is turned on. You can turn off to hide the downloading status.
 * **Screen Saver Mode**: Turn on Screen Saver mode on your device. If you want to control OptiSigns again, press Ctrl + Alt + A or Ctrl + Alt + S, this will turn off Screen Saver mode, and you can interact with OptiSigns.
 * **Override Win Size & Position**: Customize the screen size and position on your screen.
-* **Execute Remote Commands**: Allow to execute remote commands from the OptiSigns web portal
+* **Execute Remote Commands**: Allow to execute remote commands from the OptiSigns web portal. Our support team needs to enable remote commands for your account first. To request it, contact [support@optisigns.com](mailto:support@optisigns.com).
 * **Always On Top**: Keep the OptiSigns app always on top of your screen.
 * **About**: Check what version of the app you are using.
 

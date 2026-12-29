@@ -3,7 +3,7 @@
 **Article ID:** 53497007807251
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning
-**Last Updated:** 2026-11-25T17:47:47+00:00
+**Last Updated:** 2026-12-28T22:04:49+00:00
 ---
 
 * [What You'll Need](#WhatYouNeed)
@@ -78,7 +78,7 @@ Next to these is the **More** option, which will expand to encompass numerous ad
 * **Add/Remove WiFi -** Lets you add or remove a WiFi connection from the device. Requires an initial WiFi setup for this to work.
 * **View Device Info -** Lets you check device info:
 * **Remote Command History -** Displays the Remote Command history. This information can also be found on the **Activity** tab.
-* **Execute Remote Commands** - Lets you execute remote commands via a direct input command.
+* **Execute Remote Commands** - Lets you execute remote commands via a direct input command. Our support team needs to enable this for your account first. To request it, contact [support@optisigns.com](mailto:support@optisigns.com).
 * **Enable/Disable Auto Update** - Lets you enable or disable the ability of this device to receive automatic updates from OptiSigns.
 * **Install APK -** Allows you to install an APK remotely.
 

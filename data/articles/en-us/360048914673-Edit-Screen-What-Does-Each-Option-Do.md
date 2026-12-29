@@ -3,7 +3,7 @@
 **Article ID:** 360048914673
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-Does-Each-Option-Do
-**Last Updated:** 2026-12-10T21:10:18+00:00
+**Last Updated:** 2026-12-28T17:46:51+00:00
 ---
 
 Edit Screen is where you control everything about a screen: what it plays, how it looks, when it runs and how you manage the device behind it.
