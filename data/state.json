@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-29T09:54:38.337726+00:00",
+  "last_sync": "2026-12-30T09:44:59.516992+00:00",
   "articles": {
     "53216900345875": {
       "id": 53216900345875,
@@ -292,10 +292,10 @@
     "33940834613139": {
       "id": 33940834613139,
       "slug": "33940834613139-What-Do-I-Get-With-an-OptiSigns-Free-Plan",
-      "hash_val": "04ca2678b5a0af526d7ebc1bf01df72b271e45000c5f591ff10b7c8517ea6801",
-      "updated_at": "2026-12-28T17:46:44+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/33940834613139whatdoigetwit-cgtzz7456a37",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/33940834613139whatdoigetwit-cgtzz7456a37",
+      "hash_val": "aff949fc5ffe2e80d446bea48e601a1b215051f6243a815caa3d77a41167ccf5",
+      "updated_at": "2026-12-29T15:53:40+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/33940834613139whatdoigetwit-byd3bw01357x",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/33940834613139whatdoigetwit-byd3bw01357x",
       "locale": "en-us"
     },
     "33382537925267": {

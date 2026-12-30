@@ -3,7 +3,7 @@
 **Article ID:** 33940834613139
 **Locale:** en-us
 **Article URL:** https://support.optisigns.com/hc/en-us/articles/33940834613139-What-Do-I-Get-With-an-OptiSigns-Free-Plan
-**Last Updated:** 2026-12-28T17:46:44+00:00
+**Last Updated:** 2026-12-29T15:53:40+00:00
 ---
 
 The OptiSigns Free Plan lets you run up to 3 screens at no cost, for as long as you like. It's a good fit for trying digital signage on a small scale, or for a small business with simple needs.
@@ -60,7 +60,6 @@ You can use these apps on the Free Plan:
 * **Social counters** - Facebook Counter, Instagram Counter, Twitter Counter.
 * **YouTube** - YouTube, YouTube Playlist, YouTube Channel, YouTube Live Schedule.
 * **Reviews** - Google Reviews.
-* **Other** - Local Folder, 25Live.
 
 Apps not on this list show a lock and need a paid plan.
 
