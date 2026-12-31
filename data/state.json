@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-30T09:44:59.516992+00:00",
+  "last_sync": "2026-12-31T09:45:58.622509+00:00",
   "articles": {
     "53216900345875": {
       "id": 53216900345875,
@@ -679,10 +679,10 @@
     "20062273670163": {
       "id": 20062273670163,
       "slug": "20062273670163-How-to-Control-and-Schedule-Playlist-Items",
-      "hash_val": "4f9a573aba4be89276c51a4ad85379fcf9e6011e179380ab08438ddc0f8aafed",
-      "updated_at": "2026-12-04T14:34:18+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/20062273670163howtocontrola-svkoqp8agwky",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/20062273670163howtocontrola-svkoqp8agwky",
+      "hash_val": "48fb27f52eaed2823718819d1ce5b68e3ef19cd6b3655a1a38daabfca3502b75",
+      "updated_at": "2026-12-30T21:39:55+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/20062273670163howtocontrola-o4tsrehwm6d6",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/20062273670163howtocontrola-o4tsrehwm6d6",
       "locale": "en-us"
     },
     "19589190970771": {
@@ -706,10 +706,10 @@
     "18988049363859": {
       "id": 18988049363859,
       "slug": "18988049363859-Push-Contents-to-your-Screens",
-      "hash_val": "a7a2bf3c4615223ed55ab0b0653e355f209f3f2a21320924af9bd5cd9d4b7efa",
-      "updated_at": "2026-11-25T17:34:23+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/18988049363859pushcontentst-lozvoc3u7h4x",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/18988049363859pushcontentst-lozvoc3u7h4x",
+      "hash_val": "3d37cce75c809d509e5035d9a9bfc41bc297010dc0ce07cf2bb841c08ed31527",
+      "updated_at": "2026-12-30T21:36:42+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/18988049363859pushcontentst-04xn3vfhi8hm",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/18988049363859pushcontentst-04xn3vfhi8hm",
       "locale": "en-us"
     },
     "18823504383891": {
@@ -1651,10 +1651,10 @@
     "360016247974": {
       "id": 360016247974,
       "slug": "360016247974-How-to-Upload-Manage-Your-Files-Assets",
-      "hash_val": "f10a4937b518ff626fb5e9471846e1e68d5b71e41171045e17fcd289546a97c6",
-      "updated_at": "2026-11-25T17:57:49+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016247974howtouploadmana-n8qid4e6c0bl",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016247974howtouploadmana-n8qid4e6c0bl",
+      "hash_val": "bd89c287688b5648ac5ff713dcd6b2f7fc3a9226d7fcea7f761a2402cd4ab19a",
+      "updated_at": "2026-12-30T21:21:37+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016247974howtouploadmana-6pto0dfkbuvs",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360016247974howtouploadmana-6pto0dfkbuvs",
       "locale": "en-us"
     },
     "360016342373": {
@@ -3626,6 +3626,15 @@
       "updated_at": "2026-12-28T17:10:52+00:00",
       "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/59039625496211forgotyourpas-3jwjcje7p5y7",
       "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/59039625496211forgotyourpas-3jwjcje7p5y7",
+      "locale": "en-us"
+    },
+    "59128338772755": {
+      "id": 59128338772755,
+      "slug": "59128338772755-Content-Approval-with-Revue",
+      "hash_val": "88f19381f8025fbb66965ee06a4c80f5563455a3efefaa8fb14aa78091e167ed",
+      "updated_at": "2026-12-30T21:41:27+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/59128338772755contentapprov-l5mcb4om3mkk",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/59128338772755contentapprov-l5mcb4om3mkk",
       "locale": "en-us"
     }
   }
