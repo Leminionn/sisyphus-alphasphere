@@ -1,5 +1,5 @@
 {
-  "last_sync": "2026-12-31T09:45:58.622509+00:00",
+  "last_sync": "2027-01-01T10:04:34.319179+00:00",
   "articles": {
     "53216900345875": {
       "id": 53216900345875,
@@ -1336,10 +1336,10 @@
     "360055486554": {
       "id": 360055486554,
       "slug": "360055486554-Remotely-Control-and-Command-OptiSigns-Devices",
-      "hash_val": "96a7ff599eba99b58eced33df201ccb9a40c3a72212104d8a069d051f7ccd204",
-      "updated_at": "2026-12-28T22:09:04+00:00",
-      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360055486554remotelycontrol-8s1ulsoidswj",
-      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360055486554remotelycontrol-8s1ulsoidswj",
+      "hash_val": "5dbeba1d42567f085e920f6e3d3748495b3504f4eb3af96c78feee6aaf9f5ba8",
+      "updated_at": "2026-12-31T17:36:19+00:00",
+      "gemini_file_name": "fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360055486554remotelycontrol-cwwxlh5m1hhe",
+      "gemini_uri": "gemini://fileSearchStores/optibotknowledgebase-5jt5rs9svj09/documents/360055486554remotelycontrol-cwwxlh5m1hhe",
       "locale": "en-us"
     },
     "360057146573": {
